@@ -23,6 +23,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from './lib/paths.mjs';
 import { createLastmod } from './lib/lastmod.mjs';
+import { isIndexable } from './lib/index-policy.mjs';
 
 const SITE = 'https://3dmolierstudio.com';
 const MIN_SALES = 10;
@@ -39,6 +40,7 @@ for (let i = 0; i < 40; i++) {
   if (!fs.existsSync(f)) continue;
   for (const r of JSON.parse(fs.readFileSync(f, 'utf8'))) {
     if (r.status !== 'live') continue;
+    if (!isIndexable(r)) continue;   // 30.11.2026: карточка под noindex в карту не идёт
     const sales = r.sales || 0;
     const hasHand = hand.has(r.slug);
     if (!hasHand && sales < MIN_SALES) continue;
