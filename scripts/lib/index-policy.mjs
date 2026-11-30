@@ -48,12 +48,14 @@ const keysOf = o => new Set(Object.keys((o && o.links) || o || {}));
 const indexedNow = new Set(read('gsc-indexed.json', { slugs: [] }).slugs || []);
 const withVideo = new Set([...keysOf(read('model-video-page.json', {})), ...keysOf(read('video-card-links.json', {}))]);
 const ownGallery = keysOf(read('model-gallery.json', {}));
+// Карточки, на которые ведут наши внешние ссылки (старый сайт github.io и др.) - фаза 3 аудита 30.11.2026.
+const linkedFrom = new Set(read('external-links.json', { slugs: [] }).slugs || []);
 
 export function isIndexable(r) {
   if (!POLICY.enabled) return true;
   if (POLICY.hand_desc_counts && (Array.isArray(r.hand_desc) ? r.hand_desc.length : r.hand_desc)) return true;
   if (indexedNow.has(r.slug) || evidence.has(r.slug)) return true;
-  if (withVideo.has(r.slug) || ownGallery.has(r.slug)) return true;
+  if (withVideo.has(r.slug) || ownGallery.has(r.slug) || linkedFrom.has(r.slug)) return true;
   return Number(r.sales || 0) >= POLICY.min_sales;
 }
 
