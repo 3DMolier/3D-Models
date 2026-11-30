@@ -416,7 +416,17 @@ export function formatDescription(text, name) {
   const { multi, list } = titleFormats(name);
   const sfx = multi ? ' Available in ' + list.slice(0, 5).join(', ') + ' and more.' : ' Native ' + list[0] + ' file.';
   const first = (text.match(/^.*?[.!?](?=\s|$)/) || [text])[0];
-  return (first + sfx).length <= 160 ? (first + sfx).trim() : text.slice(0, 155);
+  if ((first + sfx).length <= 160) return (first + sfx).trim();
+  if (first.length <= 160) return first.trim();
+  return cutAtWord(text, 155);
+}
+
+/* 30.11.2026: раньше резали ровно на 155 знаке - у 88% карточек сниппет обрывался посреди слова («...go into the rais»). */
+export function cutAtWord(text, max) {
+  if (text.length <= max) return text.trim();
+  const cut = text.slice(0, max - 1);
+  const sp = cut.lastIndexOf(' ');
+  return (sp > max * 0.6 ? cut.slice(0, sp) : cut).replace(/[\s,;:\-]+$/, '') + '…';
 }
 
 /** Голова страницы: заголовок, соцразметка, стили, разметка schema.org. */
@@ -432,7 +442,7 @@ export function head(r, desc, schema) {
   const title = TITLE_FMT ? formatTitle(base, r.price, nm(r)) : base + (r.price ? ' - $' + r.price : '') + ' | 3D Molier';
   const social = base + ' | 3D Molier';
   const plain = desc.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-  const short = TITLE_FMT ? formatDescription(plain, nm(r)) : plain.slice(0, 155);
+  const short = TITLE_FMT ? formatDescription(plain, nm(r)) : cutAtWord(plain, 155);
   return `<head>
 <meta charset="UTF-8">
 ${isIndexable(r) ? '' : NOINDEX_META + '\n'}<meta name="viewport" content="width=device-width, initial-scale=1.0">

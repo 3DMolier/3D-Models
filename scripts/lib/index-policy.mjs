@@ -30,13 +30,30 @@ import { ROOT } from './paths.mjs';
 
 const read = (f, dflt) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8')); } catch { return dflt; } };
 
-export const POLICY = Object.assign({ enabled: false, min_sales: 3, page_dates: false }, read('index-policy.json', {}));
+/*
+ * ПРАВИЛО С 30.11.2026 (аудит reports/3dmolierstudio.com-audit). Ночная смена
+ * дописала текст почти всем карточкам, и условие «есть hand_desc» открыло весь
+ * каталог - 38 077 из 38 077. Google при этом держит в индексе ~1 тыс.: массовый
+ * текст ценности не доказывает. Поэтому hand_desc_counts: false, и открыты только
+ * карточки с внешним доказательством:
+ *   - сейчас в индексе Google (data/gsc-indexed.json - выгрузка Search Console);
+ *   - показы в Google когда-либо (data/search-evidence.json);
+ *   - ролик (model-video-page.json, video-card-links.json);
+ *   - своя галерея со студии, которой нет на TurboSquid (model-gallery.json);
+ *   - продаж на TurboSquid не меньше min_sales.
+ */
+export const POLICY = Object.assign({ enabled: false, min_sales: 3, page_dates: false, hand_desc_counts: true }, read('index-policy.json', {}));
 const evidence = new Set(read('search-evidence.json', { slugs: [] }).slugs || []);
+const keysOf = o => new Set(Object.keys((o && o.links) || o || {}));
+const indexedNow = new Set(read('gsc-indexed.json', { slugs: [] }).slugs || []);
+const withVideo = new Set([...keysOf(read('model-video-page.json', {})), ...keysOf(read('video-card-links.json', {}))]);
+const ownGallery = keysOf(read('model-gallery.json', {}));
 
 export function isIndexable(r) {
   if (!POLICY.enabled) return true;
-  if (Array.isArray(r.hand_desc) ? r.hand_desc.length : r.hand_desc) return true;
-  if (evidence.has(r.slug)) return true;
+  if (POLICY.hand_desc_counts && (Array.isArray(r.hand_desc) ? r.hand_desc.length : r.hand_desc)) return true;
+  if (indexedNow.has(r.slug) || evidence.has(r.slug)) return true;
+  if (withVideo.has(r.slug) || ownGallery.has(r.slug)) return true;
   return Number(r.sales || 0) >= POLICY.min_sales;
 }
 
