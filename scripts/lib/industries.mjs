@@ -146,7 +146,8 @@ const USE_BY_CATEGORY = {
   'aircraft': { 'simulation': 'flight simulation', 'game-development': 'game environments' },
   'ships': { 'simulation': 'naval simulation', 'game-development': 'game environments' },
   'military-vehicles': { 'simulation': 'battlefield simulation', 'game-development': 'war-game environments' },
-  'vehicles': { 'simulation': 'driving simulation', 'advertising': 'automotive advertising', 'game-development': 'game traffic' },
+  // 30.11.2026: в vehicles лежат и поезда, и автобусы, и тракторы - «driving simulation» у вагона было ошибкой.
+  'vehicles': { 'simulation': 'transport simulation', 'game-development': 'game vehicles' },
   'medical-3d-models': { 'simulation': 'medical simulation', 'virtual-reality': 'VR anatomy training' },
   'industrial-equipment': { 'simulation': 'operator training', 'hardware': 'industrial visualization' },
   'architecture-landmarks': { 'virtual-reality': 'VR walkthroughs' },
