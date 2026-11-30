@@ -1034,7 +1034,7 @@ export function renderCard(r) {
     }),
     breadcrumbSchema(r),
     videoSchema(r),
-    faqSchema(r, faqHtml),
+    // faqSchema убран 30.11.2026: расширенный FAQ Google с 2023 показывает только gov/health, а разметка повторяла шаблон.
   ].filter(Boolean).join('');
   const NL = '\n';
   // sponsorLinks - партнёрские ссылки TurboSquid с rel="sponsored noopener" (13.11.2026, lib/thumbs.mjs)

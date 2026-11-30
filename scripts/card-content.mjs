@@ -994,7 +994,15 @@ const gcd = (a, b) => b ? gcd(b, a % b) : a;
 
 export function faqBlock(f, name, cat, catSlug, price, tsUrl, seed, opts = {}) {
   const n = esc(proseName(name));
-  const pool = questionPool(f, n, cat, price, tsUrl, seed, name, opts);
+  /*
+   * 30.11.2026 (аудит индексации): общие вопросы (лицензия, «форматы смотрите на
+   * TurboSquid», «чистая сетка», поиск) стояли на всех 38 тыс. карточек - это шаблон,
+   * который Google видит как массовый текст. Оставлены только вопросы с ответом из
+   * замеренных данных модели (полигоны, текстуры, размер). Нет данных - нет блока.
+   */
+  const pool = questionPool(f, n, cat, price, tsUrl, seed, name, opts)
+    .filter(([q]) => /^(How heavy is|What texture resolution|What size is)/.test(q));
+  if (!pool.length) return '';
   const len = pool.length;
   // Выбираем 4 из пула шагом, зависящим от id: у соседних моделей набор вопросов разный.
   // Шаг ОБЯЗАН быть взаимно прост с длиной пула, иначе обход зацикливается на подмножестве
@@ -1042,7 +1050,7 @@ export function dateLine(f, updatedIso, updatedHuman, publishedIso) {
   const listed = d && !isNaN(d) ? d.toISOString().slice(0, 10) : null;
   const listedHuman = listed ? d.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) : null;
   return `        <div class="mp-meta-line">
-          <span class="mp-meta-by">By <a href="/about/" rel="author">Andrey Simonenko</a>, 3D Molier</span>${listed ? `
+          <span class="mp-meta-by">By <a href="/about/" rel="author">3D Molier studio</a></span>${listed ? `
           <span class="mp-meta-sep">&#183;</span>
           <span>Published <time datetime="${listed}">${listedHuman}</time></span>` : ''}
           <span class="mp-meta-sep">&#183;</span>
@@ -1065,7 +1073,7 @@ export function pageSchema({ name, slug, cat, catSlug, desc, hero, f, site, upda
     dateModified: updatedIso,
     isPartOf: { '@id': site + '/#website' },
     about: { '@type': 'Thing', name: plain(cat) },
-    author: { '@type': 'Person', name: 'Andrey Simonenko', jobTitle: '3D Artist and Founder', url: site + '/about/' },
+    author: { '@id': site + '/#organization' },   // 30.11.2026: текст карточки не рукопись автора - подпись студии
     publisher: { '@id': site + '/#organization' },
     breadcrumb: { '@id': `${site}/models/${slug}/#breadcrumb` },
   };
