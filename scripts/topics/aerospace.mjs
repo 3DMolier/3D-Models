@@ -1,0 +1,85 @@
+/* Тема: Aircraft 3D Models (гражданская авиация) -> /industries/aerospace/. Военная авиация - в теме military. */
+export default {
+  dir: 'aerospace',
+  preview: 'aircraft-3d-models',
+  label: 'Aerospace',
+  title: 'Aircraft 3D Models: Airliners, Business Jets, Helicopters and Engines | 3D Molier',
+  desc: 'Hand-picked civil aircraft 3D models from the 3D Molier studio: airliners, cabins and cockpits, business jets, light aircraft, helicopters and jet engines. Polygon count and licence shown for each.',
+  h1: 'Aircraft 3D Models',
+  licenceTitle: 'Licence: branded aircraft are Editorial',
+  browseTitle: 'Browse the rest of the aircraft catalog',
+  shot: {
+    "airbus-a320-generic-1230754": "/assets/img/topic/aerospace/1230754.webp",
+    "boeing-737-max-8-2328745": "/assets/img/topic/aerospace/2328745.webp",
+    "airbus-a380-800-emirates-1062832": "/assets/img/topic/aerospace/1062832.webp",
+    "boeing-747-100b-generic-1229310": "/assets/img/topic/aerospace/1229310.webp",
+    "airbus-a320neo-with-interior-generic-1348161": "/assets/img/topic/aerospace/1348161.webp",
+    "airbus-a220-300-detailed-interior-1608806": "/assets/img/topic/aerospace/1608806.webp",
+    "business-jet-cessna-citation-x-with-interior-3d-model-1259589": "/assets/img/topic/aerospace/1259589.webp",
+    "airbus-h145-helicopter-cockpit-1339405": "/assets/img/topic/aerospace/1339405.webp",
+    "business-jet-cessna-model-680-sovereign-1173984": "/assets/img/topic/aerospace/1173984.webp",
+    "cirrus-vision-sf50-light-jet-1215651": "/assets/img/topic/aerospace/1215651.webp",
+    "embraer-e-jet-e175-e2-1446637": "/assets/img/topic/aerospace/1446637.webp",
+    "concorde-supersonic-passenger-jet-airliner-generic-1124005": "/assets/img/topic/aerospace/1124005.webp",
+    "civil-helicopter-airbus-h145-1212096": "/assets/img/topic/aerospace/1212096.webp",
+    "bell-407-gx-utility-helicopter-1536498": "/assets/img/topic/aerospace/1536498.webp",
+    "agustawestland-aw139-helicopter-1602927": "/assets/img/topic/aerospace/1602927.webp"
+  },
+  groups: [
+    { id: 'airliners', h: 'Airliners',
+      more: ['/categories/aircraft/airliners/', 'All airliners'],
+      text: 'Narrow-body and wide-body passenger jets. Most are offered in a generic white livery, which is the version to buy if you plan to apply your own airline paint: the fuselage is unwrapped so a livery is a texture job, not a modelling job. Landing gear, flaps and doors are separate objects. If you need commercial rights with no manufacturer involved, the narrow-body airliner is an unbranded design under a Royalty Free licence.',
+      slugs: ['airbus-a320-generic-1230754', 'boeing-737-max-8-2328745', 'boeing-787-3-dreamliner-united-airlines-1028932', 'airbus-a350-1000-generic-1142311', 'boeing-777-300er-generic-1059833', 'airbus-a380-800-emirates-1062832', 'boeing-747-100b-generic-1229310', 'narrow-body-airliner-flight-1792777'] },
+    { id: 'cabins-cockpits', h: 'Cabins, cockpits and interiors',
+      more: ['/categories/aircraft/', 'All aircraft'],
+      text: 'Interiors are the heaviest aircraft models because every seat, bin and panel is real geometry: the Boeing 737 interior passes 4 million polygons. "With interior" in the name means the exterior and the cabin come together in one scene. These are built for camera moves down the aisle, cabin-crew training and seat-map visuals.',
+      slugs: ['boeing-737-interior-1191819', 'boeing-737-passenger-cabin-1190170', 'airbus-a320neo-with-interior-generic-1348161', 'airbus-a220-300-detailed-interior-1608806', 'business-jet-cessna-citation-x-with-interior-3d-model-1259589', 'airbus-h145-helicopter-cockpit-1339405'] },
+    { id: 'business-light', h: 'Business jets, regional and light aircraft',
+      more: ['/categories/aircraft/', 'All aircraft'],
+      text: 'Private jets, a regional jet and a single-engine trainer, plus two classics. Light aircraft are much lighter than airliners in polygon terms (the Piper Cherokee is under 50,000), which makes them a practical choice for flight-school material and real-time scenes.',
+      slugs: ['bombardier-global-6000-1073367', 'business-jet-cessna-model-680-sovereign-1173984', 'cirrus-vision-sf50-light-jet-1215651', 'embraer-e-jet-e175-e2-1446637', 'light-aircraft-piper-pa-28-cherokee-978764', 'douglas-dc-3-american-airlines-970018', 'concorde-supersonic-passenger-jet-airliner-generic-1124005'] },
+    { id: 'helicopters', h: 'Civil helicopters',
+      more: ['/categories/aircraft/helicopters/', 'All helicopters'],
+      text: 'Light singles and twin-engine utility helicopters. Main and tail rotors are separate objects so they can be spun. For military helicopters, see the <a href="/industries/military-defense/">military page</a>.',
+      slugs: ['civil-helicopter-airbus-h145-1212096', 'bell-407-gx-utility-helicopter-1536498', 'helicopter-agustawestland-aw169-1211569', 'helicopter-sikorsky-s76-1065475', 'agustawestland-aw139-helicopter-1602927', 'helicopter-robinson-r22-1041329', 'medical-helicopter-1597419'] },
+    { id: 'engines', h: 'Engines',
+      more: ['/categories/aircraft/', 'All aircraft'],
+      text: 'Sectioned engines show what is inside: fan, compressor stages, combustor and turbine are modelled and the casing is cut away. They are made for training material and technical animation, and they are heavy, at 0.7 to 2.9 million polygons.',
+      slugs: ['turbofan-aircraft-engine-cfm-international-cfm56-sectioned-1025331', 'turboprop-aircraft-engine-canada-pt6-sectioned-1028449', 'turbofan-aircraft-engine-1019711'] },
+  ],
+  facts: ({ all, floor10 }) => {
+    const air = all.filter(r => r.category === 'aircraft');
+    const n = re => floor10(air.filter(r => re.test(r.name)).length) + '+';
+    return [
+      [n(/boeing/i), 'Boeing models'],
+      [n(/airbus/i), 'Airbus models'],
+      [n(/helicopter/i), 'helicopters'],
+      [floor10(air.length) + '+', 'aircraft models'],
+    ];
+  },
+  intro: ({ picked }) => `        <p>This page is a hand-picked selection of ${picked.length} civil aircraft models from the 3D Molier studio catalog: airliners, cabins and cockpits, business jets, light aircraft, helicopters and engines. Each one was modelled by our artists from reference to real-world scale, and each links to a page with the full specification.</p>
+        <p>Each group starts with a short note on what to check before buying. Under every picture you will see the polygon count, texture size and licence, so you can compare models without opening each page.</p>`,
+  uses: [
+    ['Flight and cabin-crew training', 'Scale is real and moving parts are separate objects. Cabin and cockpit models give trainees the right layout to learn. See <a href="/industries/simulation/">simulation models</a>.'],
+    ['Airline and airport visuals', 'Buy the generic white version and apply your own livery as a texture. Remember that a branded airframe is Editorial, so check the licence before an advertising job.'],
+    ['Film, broadcast and news graphics', 'Use the models as they are. For news and documentary an Editorial licence is enough.'],
+    ['Technical animation', 'Sectioned engines and separate gear, flaps and doors are made for explaining how a system works. They are heavy, so plan render time, not real time.'],
+  ],
+  licence: ({ picked, edCount }) => `        <p>An Airbus, a Boeing or a Bell is a real product from a real manufacturer, and marketplaces list such models as <b>Editorial Uses Only</b>, even in a plain white livery. On this page that applies to ${edCount} of the ${picked.length} models. Editorial use covers news, commentary, documentary, education, training material and portfolio work. It does not cover advertising, merchandise or anything offered for sale.</p>
+        <p>The remaining ${picked.length - edCount} are unbranded designs under a <b>Royalty Free</b> licence: buy once and use in commercial work. The licence of each model is shown under its picture and on its own page, and the TurboSquid listing is the authoritative source. Details and examples are on the <a href="/license/">licence page</a>.</p>`,
+  faq: ({ picked, polys, edCount }) => [
+    ['Can I put my own airline livery on a model?', 'Yes. Buy the generic version. The fuselage, wings and tail are unwrapped, so a livery is a new texture. Editing a model does not change its licence.'],
+    ['Can I use a Boeing or Airbus model in an advertisement?', `Not under the marketplace licence. ${edCount} of the ${picked.length} models on this page are Editorial Uses Only because they show a real manufacturer's aircraft. For advertising, use one of the unbranded Royalty Free models, or ask us about a custom unbranded design.`],
+    ['Are these models game-ready?', `Not out of the box. They are high-detail assets: the lightest on this page is ${polys[0].toLocaleString('en-US')} polygons and the heaviest is ${polys[polys.length - 1].toLocaleString('en-US')}. For a real-time engine, plan to reduce the mesh or build LODs.`],
+    ['Which file formats do I get?', 'The native scene is 3ds Max with V-Ray materials. Listings also include exchange formats such as FBX and OBJ, and many add Cinema 4D, Maya and Blender. The exact list is on each TurboSquid product page, which every model page links to.'],
+    ['Can you build an aircraft or a livery that is not in the catalog?', 'Yes. The studio takes custom orders, including variants of an existing model: a livery, an opened door, a cabin layout, a simplified version for real time. Use the <a href="/custom-order/">custom order form</a> and name the model you want to start from.'],
+  ],
+  browse: [
+    ['/categories/aircraft/airliners/', 'Airliners'],
+    ['/categories/aircraft/helicopters/', 'Helicopters'],
+    ['/categories/aircraft/drones/', 'Drones and UAVs'],
+    ['/categories/aircraft/fighter-jets/', 'Fighter jets'],
+    ['/industries/military-defense/', 'Military aircraft, armor and ships'],
+    ['/categories/aircraft/', 'All aircraft 3D models'],
+  ],
+};
