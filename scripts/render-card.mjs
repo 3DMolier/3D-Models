@@ -28,6 +28,7 @@ import {
 } from './card-content.mjs';
 import { INDUSTRY_NAME, useLabel } from './lib/industries.mjs';
 import { brandOf, brandById } from './lib/brands.mjs';
+import { isEditorial } from './lib/ts-licence.mjs';
 
 import { ROOT } from './lib/paths.mjs';
 import { isIndexable, pageDate, NOINDEX_META } from './lib/index-policy.mjs';
@@ -122,6 +123,7 @@ export function toContentFields(r) {
      * названию заново.
      */
     brand: r.brand || null,
+    editorial: r.editorial !== undefined ? !!r.editorial : !!r.brand,
     days: r.days_in_sales || 0,
     /*
      * Число покупок. Нужно прозе: с 07.10.2026 возраст листинга называется
@@ -146,7 +148,7 @@ export function toContentFields(r) {
      * (там - в рукописном тексте); в ключах таких карточек было 19.
      */
     keywords: (r.keywords && r.keywords.length ? r.keywords : (r.seo_keywords || []))
-      .filter(k => !(r.brand && /advertis/i.test(k))),
+      .filter(k => !((r.editorial || r.brand) && /advertis/i.test(k))),
     sub: r.subcategory || '',
     // Назначения выводятся из отраслей и категории, а не из колонки Excel:
     // на карточке это «film & TV VFX», «game assets», а в Excel лежат
@@ -158,7 +160,8 @@ export function toContentFields(r) {
     // Есть ли марка у каждой версии семьи - тем же правилом, что ставит лицензию у собственной записи версии
     // (build-model-records: brandOf(имя) || brandById(номер)). Нужно строке License: у склеенной карточки
     // бывают версии с маркой (Editorial) и без неё (Royalty Free) - замечание основателя 10.11.2026.
-    variantBrands: (r.family || []).map(v => !!(brandOf(v.name || '') || brandById(v.id))),
+    // 02.12.2026: признак Editorial версии - по данным TurboSquid, марка - запасное правило.
+    variantBrands: (r.family || []).map(v => isEditorial(v.id, brandOf(v.name || '') || brandById(v.id))),
     specs: s ? {
       polygons: s.polygons, vertices: s.vertices, geometry: s.geometry,
       textures: s.textures, textureSizes: s.textureSizes || [],
@@ -762,7 +765,7 @@ export function details(r, f, seed, faqHtml) {
     // Таблица, а не сетка: сетку карточка использует только в узкой раскладке,
     // а на живых страницах стоит таблица характеристик.
     + specTable(f, nm(r), r.category_name, cs, r.price,
-      { brand: r.brand, hideIndustryRows: true, selfName: r.name })
+      { brand: r.brand, editorial: r.editorial !== undefined ? !!r.editorial : !!r.brand, hideIndustryRows: true, selfName: r.name })
     /*
      * «Use Cases» - подписи назначений рядом с характеристиками. Ссылка ведёт в
      * отрасль, а подпись показывает, ЧТО с моделью делают: у отрасли

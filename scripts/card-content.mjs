@@ -13,6 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { brandOf } from './lib/brands.mjs';
+import { hasTsLicence } from './lib/ts-licence.mjs';
 import { INDUSTRY_NAME, useLabel, industriesOf } from './lib/industries.mjs';
 import { isMilitary } from './lib/military.mjs';
 import { ROOT } from './lib/paths.mjs';
@@ -38,7 +39,7 @@ try {
  */
 // Марку передаём как признак редакционной лицензии: у брендовой модели реклама
 // запрещена, и в отраслях её быть не должно (см. industriesOf).
-const indsOf = (f, catSlug) => industriesOf(f.industries, catSlug, undefined, !!f.brand);
+const indsOf = (f, catSlug) => industriesOf(f.industries, catSlug, undefined, !!(f.brand || f.editorial));
 
 // Параметры файла выводятся из названия: сводного списка форматов у нас нет,
 // пока не оживёт API студии. Правила заданы основателем; порядок проверок
@@ -642,7 +643,7 @@ export function description(f, name, cat, price, seed, catSlugIn) {
    * остальные применения - кино, игры, архитектура - редакционной лицензии не
    * противоречат, и они в этой фразе верные.
    */
-  if (f.brand || brandOf(name)) {
+  if (f.brand || f.editorial || brandOf(name)) {
     useSent = useSent
       .replace(/\b(automotive|product|food|fashion|sports?)\s+advertising,\s*/gi, '')
       .replace(/,\s*(automotive|product|food|fashion|sports?)?\s*advertising\s+renders/gi, '')
@@ -797,7 +798,8 @@ export function specRows(f, name, cat, catSlug, price, opts = {}) {
   // Лицензия зависит от того, изображает ли модель чужую торговую марку.
   // Раньше здесь стояло безусловное «Royalty Free» - и на брендовых карточках
   // сайт письменно разрешал то, что лицензией запрещено.
-  const brand = opts.brand !== undefined ? opts.brand : brandOf(name);
+  // 02.12.2026: «brand» здесь значит «Editorial по TurboSquid» (opts.editorial), марка - запасное правило.
+  const brand = opts.editorial !== undefined ? opts.editorial : (opts.brand !== undefined ? opts.brand : brandOf(name));
   /*
    * Семья с версиями под маркой и без неё (10.11.2026, замечание основателя на Baseball Hat 3): текст
    * объяснял «branded ones carry editorial terms; the plain cap does not», а таблица говорила одно
@@ -806,9 +808,17 @@ export function specRows(f, name, cat, catSlug, price, opts = {}) {
    */
   const vb = f.variantBrands || [];
   const nBr = vb.filter(Boolean).length + (brand ? 1 : 0), nPl = vb.length + 1 - nBr;
-  const grp = (self, n) => (self ? 'version' : 'variant') + (n > 1 ? 's' : '');
+  // Пока нет фактов TurboSquid (data/ts-licence.json) - прежняя подпись «Plain/Branded»: она верна для правила по марке,
+  // и смена слов без смены данных переписала бы ~3,2 тыс. карточек впустую. С фактами Editorial бывает и без марки.
+  const TS = hasTsLicence();
+  const grp = TS
+    ? (self, n) => (self ? 'This version' : 'Other version') + (n > 1 && !self ? 's' : '')
+    : (self, n) => (self ? 'version' : 'variant') + (n > 1 ? 's' : '');
+  const cap = s => (TS ? s : s);
   const license = nBr && nPl
-    ? `Plain ${grp(!brand, nPl)}: <a href="/license/">Royalty Free</a><br>Branded ${grp(!!brand, nBr)}: <a href="/license/">Editorial Uses Only</a>`
+    ? (TS
+      ? `${grp(!brand, nPl)}: <a href="/license/">Royalty Free</a><br>${grp(!!brand, nBr)}: <a href="/license/">Editorial Uses Only</a>`
+      : `Plain ${grp(!brand, nPl)}: <a href="/license/">Royalty Free</a><br>Branded ${grp(!!brand, nBr)}: <a href="/license/">Editorial Uses Only</a>`)
     : `<a href="/license/">${brand ? 'Editorial Uses Only (TurboSquid)' : 'Royalty Free (TurboSquid)'}</a>`;
   rows.push(['License', license]);
   rows.push(['Price', `$${price} USD`]);
