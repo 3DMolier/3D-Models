@@ -20,6 +20,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { isMilitary } from './lib/military.mjs';
 import { brandOf } from './lib/brands.mjs';
+import { isEditorial } from './lib/ts-licence.mjs';
 
 import { ROOT } from './lib/paths.mjs';
 const RECS = path.join(ROOT, 'data', 'records');
@@ -75,7 +76,8 @@ for (const r of records) {
    * («Bell Helicopter»), а сырое имя модели её не содержит в том же виде.
    * У поля должен быть один хозяин, иначе проверка спорит с данными.
    */
-  const wantLic = r.brand ? 'Editorial Uses Only (TurboSquid)' : 'Royalty Free (TurboSquid)';
+  // 02.12.2026: лицензия по данным TurboSquid (lib/ts-licence.mjs), марка - запасное правило.
+  const wantLic = isEditorial(r.id, r.brand) ? 'Editorial Uses Only (TurboSquid)' : 'Royalty Free (TurboSquid)';
   if (r.licence !== wantLic) b4.push(r.slug + ': «' + r.licence + '», ожидалось «' + wantLic + '»');
 
   // 5. боевые сценарии - только у военных

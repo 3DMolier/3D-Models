@@ -30,6 +30,7 @@ import { loadModelCategories } from './lib/taxonomy.mjs';
 import { proseOf } from './lib/page-text.mjs';
 import { isMilitary } from './lib/military.mjs';
 import { brandOf } from './lib/brands.mjs';
+import { editorialById } from './lib/ts-licence.mjs';
 
 import { ROOT } from './lib/paths.mjs';
 const MODELS = path.join(ROOT, 'models');
@@ -157,13 +158,17 @@ for (let k = 0; k < dirs.length; k += step) {
     .replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
   {
     const ok = /^(Royalty Free|Editorial Uses Only) \(TurboSquid\)$/.test(licCell)
+      || /^(?:This version|Other versions?): Royalty Free (?:This version|Other versions?): Editorial Uses Only$/.test(licCell)
       || /^Plain (?:version|variant)s?: Royalty Free Branded (?:version|variant)s?: Editorial Uses Only$/.test(licCell);
     if (licCell && !ok && bad7.length < 6) bad7.push(d + ': «' + licCell + '»');
   }
 
   // 8. брендовая модель -> Editorial Uses Only (в смешанной строке - у версий с маркой)
   {
-    if (brandOf(h1) && licCell && !/Editorial Uses Only/.test(licCell) && bad8.length < 6) bad8.push(d + ' (' + brandOf(h1) + '): «' + licCell + '»');
+    // 02.12.2026: при фактах TurboSquid марка не решает - TurboSquid мог дать брендовой модели Royalty Free.
+    const tsEd = editorialById((d.match(/-(\d+)$/) || [])[1]);
+    const wantEd = tsEd === null ? !!brandOf(h1) : tsEd;
+    if (wantEd && licCell && !/Editorial Uses Only/.test(licCell) && bad8.length < 6) bad8.push(d + ' (' + (brandOf(h1) || 'TurboSquid: Editorial') + '): «' + licCell + '»');
   }
 
   // 9. отрасли существуют среди разделов сайта
