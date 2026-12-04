@@ -293,4 +293,13 @@ git('push', 'origin', 'HEAD:main');
 const remote = git('ls-remote', 'origin', 'main').split(/\s/)[0];
 if (remote !== pushed) finish(1, 'ОСТАНОВЛЕНО: push прошёл, но на GitHub другой коммит. Нужен человек.');
 say('опубликовано на GitHub');
-finish(0, 'ГОТОВО: сайт обновлён и опубликован.');
+// Push ещё не значит, что сайт обновился: шаг выкладки GitHub Pages иногда зависает до своего 10-минутного лимита
+// (см. scripts/verify-deploy.mjs). Ждём результат и при сбое перезапускаем выкладку пустым коммитом.
+try {
+  const { execFileSync: xf } = await import('node:child_process');
+  const out = xf(process.execPath, [path.join(ROOT, 'scripts', 'verify-deploy.mjs'), '--retry'], { cwd: ROOT, encoding: 'utf8', timeout: 55 * 60 * 1000 });
+  say(out.trim().split(String.fromCharCode(10)).pop());
+} catch (e) {
+  finish(1, 'ОПУБЛИКОВАНО НА GITHUB, НО ВЫКЛАДКА НА САЙТ НЕ ПРОШЛА: ' + String(e.stdout || e.message).trim().split(String.fromCharCode(10)).pop() + '. Нужен человек.');
+}
+finish(0, 'ГОТОВО: сайт обновлён, опубликован и выложен.');
