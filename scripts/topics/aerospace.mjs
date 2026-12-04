@@ -81,6 +81,7 @@ export default {
     ['/categories/aircraft/fighter-jets/', 'Fighter jets'],
     ['/industries/military-defense/', 'Military aircraft, armor and ships'],
     ['/industries/simulation/', 'Simulation models'],
+    ['/industries/drones/', 'Drone and UAV page'],
     ['/categories/aircraft/', 'All aircraft 3D models'],
   ],
 };

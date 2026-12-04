@@ -53,7 +53,12 @@ for (const m of menu.matchAll(/<a href="\/industries\/([^/]+)\/"[^>]*>[\s\S]*?<s
   items.push({ slug: m[1], name: m[2], desc: m[3] });
 }
 // Тематические страницы, которых нет в меню шапки (меню прошито в каждую страницу сайта, ради одной ссылки его не трогаем).
-for (const x of [{ slug: 'maritime', name: 'Maritime', desc: 'Cargo ships, tankers, cruise ships, submarines, yachts' }]) {
+for (const x of [
+  { slug: 'maritime', name: 'Maritime', desc: 'Cargo ships, tankers, cruise ships, submarines, yachts' },
+  { slug: 'drones', name: 'Drones & UAV', desc: 'Military UAVs, FPV, quadcopters, air taxis' },
+  { slug: 'industrial-equipment', name: 'Industrial', desc: 'Energy, oil and gas, cranes, robots, farm machinery' },
+  { slug: 'synthetic-data', name: 'Synthetic Data', desc: 'Generic vehicles, people, street and warehouse objects' },
+]) {
   if (!items.some(i => i.slug === x.slug)) items.push(x);
 }
 if (items.length < 5) { console.error('в меню нашлось всего ' + items.length + ' отраслей, останавливаюсь'); process.exit(1); }
@@ -97,6 +102,9 @@ const COVER = {
   'event-management': 1398430,       // Santa Sleigh
   'hardware': 1500054,               // Black Smartphone
   'maritime': 1052807,               // Oil Tanker Generic
+  'drones': 961845,                  // MQ-9 Reaper
+  'industrial-equipment': 1074055,   // KUKA KR 210
+  'synthetic-data': 942006,          // Generic Hybrid Car
   'simulation': 1211595,             // F-35 Lightning II
   '3d-printing': 1092671,            // Apple AirPods Set
 };

@@ -70,5 +70,6 @@ export default {
     ['/categories/medical-3d-models/medical-equipment/', 'Medical equipment'],
     ['/categories/medical-3d-models/dental/', 'Dental'],
     ['/categories/medical-3d-models/', 'All medical 3D models'],
+    ['/industries/simulation/', 'Simulation models'],
   ],
 };

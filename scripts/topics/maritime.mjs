@@ -74,6 +74,7 @@ export default {
     ['/categories/ships/submarines/', 'Submarines'],
     ['/categories/ships/boats-yachts/', 'Boats and yachts'],
     ['/industries/military-defense/', 'Military aircraft, armor and warships'],
+    ['/industries/industrial-equipment/', 'Oil, gas and offshore equipment'],
     ['/categories/ships/', 'All ship 3D models'],
   ],
 };

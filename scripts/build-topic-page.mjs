@@ -45,7 +45,7 @@ const GROUPS = T.groups;
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const kPoly = n => !n ? '' : n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M' : Math.round(n / 1000) + 'k';
-const texOf = r => { const t = (r.specs?.textureSizes || [])[0] || ''; const m = /^(\d+)x/.exec(t); return m ? (Number(m[1]) >= 8192 ? '8K' : Number(m[1]) >= 4096 ? '4K' : Number(m[1]) >= 2048 ? '2K' : Number(m[1]) >= 1024 ? '1K' : m[1] + 'px') : ''; };
+const texOf = r => { const t = (r.specs?.textureSizes || [])[0] || ''; const m = /^(\d+)x/.exec(t); return m ? (Number(m[1]) >= 8192 ? '8K' : Number(m[1]) >= 4096 ? '4K' : Number(m[1]) >= 2048 ? '2K' : Number(m[1]) >= 1000 ? '1K' : m[1] + 'px') : ''; };
 const nameOf = r => String(r.name).replace(/\s+3D Model$/i, '');
 const lic = r => (isEditorial(r.id, r.brand) ? 'Editorial' : 'Royalty Free');
 

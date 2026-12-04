@@ -113,6 +113,10 @@ export default {
     "Missiles and rockets"
   ],
   [
+    "/industries/drones/",
+    "Drones and UAVs"
+  ],
+  [
     "/industries/maritime/",
     "Civil and support ships"
   ],
