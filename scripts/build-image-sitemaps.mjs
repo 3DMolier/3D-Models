@@ -66,3 +66,13 @@ for (const f of fs.readdirSync(path.join(ROOT, 'sitemaps'))) {
   }
 }
 console.log('\nготово: ' + written.length + ' файлов');
+
+// Корневой индекс image-sitemap.xml: только реально записанные файлы. До 04.12.2026 он не обновлялся и ссылался
+// на удалённый image-sitemap-2.xml (404), а Search Console держит этот индекс отдельной отправкой.
+{
+  const idx = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + written.map(f => '  <sitemap>\n    <loc>' + SITE + '/sitemaps/' + f + '</loc>\n  </sitemap>').join('\n')
+    + '\n</sitemapindex>\n';
+  fs.writeFileSync(path.join(ROOT, 'image-sitemap.xml'), idx);
+  console.log('корневой индекс: image-sitemap.xml, файлов ' + written.length);
+}

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://3dmolierstudio.com/industries/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -31,6 +31,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://3dmolierstudio.com/industries/drones/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://3dmolierstudio.com/industries/event-management/</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -55,13 +61,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://3dmolierstudio.com/industries/medical/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://3dmolierstudio.com/industries/military-defense/</loc>
+    <loc>https://3dmolierstudio.com/industries/industrial-equipment/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -73,19 +73,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://3dmolierstudio.com/industries/drones/</loc>
+    <loc>https://3dmolierstudio.com/industries/medical/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://3dmolierstudio.com/industries/industrial-equipment/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://3dmolierstudio.com/industries/synthetic-data/</loc>
+    <loc>https://3dmolierstudio.com/industries/military-defense/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -99,6 +93,12 @@
   <url>
     <loc>https://3dmolierstudio.com/industries/software-development/</loc>
     <lastmod>2026-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://3dmolierstudio.com/industries/synthetic-data/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
