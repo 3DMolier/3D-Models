@@ -52,6 +52,10 @@ const menu = (header.match(/id="nav-industries-menu"[\s\S]*?<\/div>/) || [''])[0
 for (const m of menu.matchAll(/<a href="\/industries\/([^/]+)\/"[^>]*>[\s\S]*?<span class="mega-name">([^<]+)<\/span>[\s\S]*?<span class="mega-desc">([^<]*)<\/span>/g)) {
   items.push({ slug: m[1], name: m[2], desc: m[3] });
 }
+// Тематические страницы, которых нет в меню шапки (меню прошито в каждую страницу сайта, ради одной ссылки его не трогаем).
+for (const x of [{ slug: 'maritime', name: 'Maritime', desc: 'Cargo ships, tankers, cruise ships, submarines, yachts' }]) {
+  if (!items.some(i => i.slug === x.slug)) items.push(x);
+}
 if (items.length < 5) { console.error('в меню нашлось всего ' + items.length + ' отраслей, останавливаюсь'); process.exit(1); }
 
 // Страница отрасли должна существовать: иначе хаб сам станет источником 404.
@@ -92,6 +96,7 @@ const COVER = {
   'software-development': 991157,    // Generic Laptop 10
   'event-management': 1398430,       // Santa Sleigh
   'hardware': 1500054,               // Black Smartphone
+  'maritime': 1052807,               // Oil Tanker Generic
   'simulation': 1211595,             // F-35 Lightning II
   '3d-printing': 1092671,            // Apple AirPods Set
 };

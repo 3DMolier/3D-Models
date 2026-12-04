@@ -113,6 +113,10 @@ export default {
     "Missiles and rockets"
   ],
   [
+    "/industries/maritime/",
+    "Civil and support ships"
+  ],
+  [
     "/collections/military/",
     "Military collections (multi-model sets)"
   ]

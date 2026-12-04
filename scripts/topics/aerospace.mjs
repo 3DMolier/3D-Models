@@ -80,6 +80,7 @@ export default {
     ['/categories/aircraft/drones/', 'Drones and UAVs'],
     ['/categories/aircraft/fighter-jets/', 'Fighter jets'],
     ['/industries/military-defense/', 'Military aircraft, armor and ships'],
+    ['/industries/simulation/', 'Simulation models'],
     ['/categories/aircraft/', 'All aircraft 3D models'],
   ],
 };

@@ -24,7 +24,10 @@ const TOPIC = ti > 0 ? process.argv[ti + 1] : 'military';
 const T = (await import('./topics/' + TOPIC + '.mjs')).default;
 const BASE = 'https://3dmolierstudio.com';
 const URL_PATH = '/industries/' + T.dir + '/';
-const SRC = path.join(ROOT, 'industries', T.dir, 'index.html');
+const OWN = path.join(ROOT, 'industries', T.dir, 'index.html');
+// Новая страница (адреса ещё нет): шапку, подвал и стили берём у страницы T.template и меняем адреса на свои.
+const NEW_PAGE = !fs.existsSync(OWN);
+const SRC = NEW_PAGE ? path.join(ROOT, 'industries', T.template, 'index.html') : OWN;
 const OUT_DIR = LIVE ? path.join(ROOT, 'industries', T.dir) : path.join(ROOT, 'preview', T.preview);
 
 // ── данные ──
@@ -178,6 +181,10 @@ ${FAQ.map(([q, a]) => `<h3>${esc(q)}</h3>\n<p>${a}</p>`).join('\n')}
 
 // ── сборка из живой страницы как из образца (шапка, подвал, стили) ──
 let h = fs.readFileSync(SRC, 'utf8');
+if (NEW_PAGE) {
+  h = h.split('/industries/' + T.template + '/').join('/industries/' + T.dir + '/');
+  h = h.replace(/("position": 3, "name": ")[^"]*(")/, (x, p, q) => p + H1 + q);
+}
 const a = h.indexOf('<main'), b = h.indexOf('</main>') + 7;
 h = h.slice(0, a) + main + h.slice(b);
 h = h.replace(/<title>[\s\S]*?<\/title>/, () => '<title>' + esc(TITLE) + '</title>');
