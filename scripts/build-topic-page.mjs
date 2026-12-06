@@ -89,6 +89,9 @@ const TITLE = T.title, DESC = T.desc, H1 = T.h1;
 
 
 const FAQ = T.faq(ctx);
+// Дата обновления: день сборки. Пересобирать страницу только при настоящей правке содержания.
+const UPDATED = new Date().toISOString().slice(0, 10);
+const UPDATED_TEXT = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 
 const main = `<main class="cat-main" id="main-content">
 <style>
@@ -163,6 +166,16 @@ ${T.licence(ctx)}
       <h2 class="section-h2 section-h2--mb24">Questions buyers ask</h2>
       <div class="tp-prose">
 ${FAQ.map(([q, a]) => `<h3>${esc(q)}</h3>\n<p>${a}</p>`).join('\n')}
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section page-section--border-bottom" id="studio">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="section-h2 section-h2--mb24">Who made these models</h2>
+      <div class="tp-prose">
+        <p>Every model on this page was built by hand at 3D Molier International, a 3D modelling studio founded by Andrey Simonenko. The studio began in architectural visualization in 2003 and has worked only on stock 3D models since 2007. About 1,000 artists work through its production platform to one written standard, and each model passes technical and visual quality control by people before release. No generative AI is used in the geometry, textures or renders. More on the <a href="/about/">about page</a> and in the <a href="/model-standards/">production standard</a>.</p>
+        <p>Page updated: <time datetime="${UPDATED}">${UPDATED_TEXT}</time></p>
       </div>
     </div>
   </section>
