@@ -1,0 +1,3320 @@
+{
+ "20-ft-iso-container-white-955965": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "aai-rq-7-shadow-uav-969532": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  },
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "adjustable-stage-1253889": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "aerial-surveillance-drone-2341184": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "aerial-surveillance-drone-for-print-2349880": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "agm-84-harpoon-missile-1393841": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "agustawestland-aw139-helicopter-1602927": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "ah-64d-apache-longbow-1091351": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "air-balloon-1235402": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "airbus-a220-300-detailed-interior-1608806": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "airbus-a320-generic-1230754": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "airbus-a320neo-with-interior-generic-1348161": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "airbus-a350-1000-generic-1142311": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "airbus-a380-800-emirates-1062832": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "airbus-a400m-atlas-turboprop-military-transport-aircraft-1605777": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "airbus-h145-helicopter-cockpit-1339405": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "aircraft-cockpit-trainer-with-stairs-2576614": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "airplane-simulator-machine-generic-1329304": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "airport-area-1476865": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "airport-passenger-boarding-jetway-bridge-1333068": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "alien-ufo-1359073": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "alloy-wheel-with-tires-for-3d-print-2351974": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "amazon-prime-air-delivery-drone-with-package-1428903": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "american-football-player-fur-1437781": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "ammonite-for-3d-print-2256173": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "amphibious-armoured-personnel-carrier-btr-80-1043061": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "anatomical-male-head-model-with-neck-1467452": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "anatomical-model-of-knee-joint-for-print-2285075": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "anatomy-male-muscular-system-1236282": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "animated-chimpanzee-running-dark-skin-fur-rigged-1435772": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "animated-cow-eating-rigged-3d-model-1418613": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "animated-crocodile-eating-rigged-1447338": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  },
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "animated-elephant-walking-fur-rigged-1451500": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  },
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "animated-flight-monarch-butterfly-rigged-1469616": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "animated-swims-atlantic-salmon-fish-rigged-1431489": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "animated-tyrannosaurus-rex-roaring-rigged-1478313": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  },
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "anti-drone-interceptor-uav-2580764": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "anti-tank-missile-fgm-148-javelin-set-1125497": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "antigravity-a1-drone-with-integrated-camera-2556961": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "antique-ornate-skeleton-key-silver-for-3d-print-2256867": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "antique-poseidon-marble-statue-for-3d-print-2270584": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "antique-wooden-bow-with-arrows-1362726": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "apple-airpods-set-1092671": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "apple-performa-plus-display-945642": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "aqueduct-section-greco-roman-1046424": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "araho-freezer-processor-factory-trawler-1513420": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "ark-of-covenant-1845821": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "arleigh-burke-destroyer-porter-ddg-78-1157592": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "attack-aircraft-a-10-thunderbolt-ii-1112752": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "attack-helicopter-bell-ah-1z-viper-929526": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "australian-defence-vessel-cape-otway-2113211": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "autonomous-aerial-vehicle-ehang-184-1236953": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "b-form-dna-structure-1836656": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "bafta-award-1127172": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "baguette-2-960919": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "bakery-foods-packaging-machine-1350965": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "base-station-5g-mobile-network-antenna-on-post-1633889": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "baseball-hat-3-968930": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "basketball-arena-1612609": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  },
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "battle-position-howitzer-m777-155mm-desert-3d-model-1311902": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "baykar-bayraktar-akinci-combat-drone-2133384": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "bell-407-gx-utility-helicopter-1536498": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "beveled-edge-small-aseptic-carton-with-cap-1789852": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "billboard-3-966167": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  },
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "black-elderly-man-everyday-style-t-pose-2015209": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "black-smartphone-1500054": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "blank-four-way-signpost-black-1235499": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "blighter-auds-anti-uav-defence-system-with-radar-set-1773080": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "blooming-red-hibiscus-flower-1648907": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "blow-out-preventer-1027831": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "blue-balloon-1253316": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "blue-marlin-vessel-semi-submersible-2325186": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "blue-painted-mailbox-1511384": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "boeing-737-cockpit-1188630": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "boeing-737-interior-1191819": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "boeing-737-max-8-2328745": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "boeing-737-passenger-cabin-1190170": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "boeing-747-100b-generic-1229310": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "boeing-777-300er-generic-1059833": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "boeing-787-3-dreamliner-united-airlines-1028932": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "boeing-b52-stratofortress-strategic-bomber-1610999": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "boeing-c17-globemaster-iii-cargo-door-open-1892082": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "bombardier-global-6000-1073367": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "bose-quiet-comfort-headphones-black-lying-on-1350296": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "boxer-dog-for-print-2282732": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "boy-brain-1828133": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "branch-with-leaves-2-927705": [
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "building-with-columns-3d-model-1027691": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "business-jet-cessna-citation-x-with-interior-3d-model-1259589": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "business-jet-cessna-model-680-sovereign-1173984": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "business-woman-african-american-rigged-2-934045": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "businessman-910251": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "bust-athena-giustiniani-marble-for-print-2280725": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "c-arm-system-with-table-toshiba-infinix-i-core-1226627": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "cable-laying-vessel-2175522": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "caesar-augustus-of-prima-porta-roman-statue-for-print-2280727": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "camcopter-s-100-naval-surveillance-drone-grey-2498875": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "camera-lense-1350959": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "cancer-cell-for-3d-print-2256189": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "car-carrier-cargo-ship-1942215": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "cardboard-box-3-924660": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "cargo-oil-supertanker-2343033": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "cargo-van-barn-doors-simple-interior-white-1826013": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "carp-skeleton-for-3d-print-2333887": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "casual-style-black-girl-child-t-pose-2093431": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "cctv-camera-989126": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "cell-tower-1219166": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "cellular-tower-site-1219492": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "center-pivot-irrigation-system-1241323": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "centipede-warm-season-grass-982317": [
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "chengdu-xianglong-wz7-uav-1882209": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "circular-truss-stage-lighting-1329540": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "cirrus-vision-sf50-light-jet-1215651": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "cisco-unified-ip-phone-7961g-1037445": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "civil-helicopter-airbus-h145-1212096": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "classic-park-bench-1339396": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "classic-sunglasses-gradient-light-blue-1237030": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "closed-paint-can-910614": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "cn-tower-toronto-1518220": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "coast-guard-cutter-jacob-poroo-sentinel-class-ship-1329543": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "colosseum-1358782": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  },
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "combat-drone-tai-anka-s-1912204": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  },
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "combat-ship-class-corvette-navy-2328654": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "combine-harvester-generic-1848549": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "command-ship-uss-mount-whitney-2015823": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "communications-satellite-1235517": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "complete-female-body-anatomy-1611038": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "concorde-supersonic-passenger-jet-airliner-generic-1124005": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "concrete-barrier-967921": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "concrete-pillars-set-1033049": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "confetti-999258": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  },
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "construction-worker-with-hardhat-standing-pose-1140028": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "container-ship-generic-1129472": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "contender-39-fa-sport-fishing-boat-1577281": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "conveyor-belt-909860": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "coronavirus-2019-ncov-sars-cov-2-1515999": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "coronavirus-2019-ncov-sars-cov-2-cross-section-1516000": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "crawler-crane-liebherr-lr1250-1296437": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "cross-section-of-steam-turbine-1400502": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "cross-section-of-the-human-eye-left-part-1513423": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "curiosity-mars-rover-1511835": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "cyborg-male-t-pose-2101323": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "deep-sea-tug-1137212": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "dental-drill-1286726": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "dental-mold-995607": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "desert-tumbleweed-1398401": [
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "dhl-quadcopter-drone-1604597": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "digit-robot-2099666": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "digital-camera-slr-generic-934661": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "direct-railway-section-1372507": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "disco-ball-rainbow-939054": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  },
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "disposable-syringe-2ml-set-1011744": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "dive-boat-1104323": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "dji-avata-drone-1980650": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "dji-phantom-3-professional-quadcopter-red-3d-model-1077189": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "dolphin-rigged-987498": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  },
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "dongfeng-uav-launcher-vehicle-ctl-181-with-drone-2556720": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "double-slipper-clawfoot-bath-897518": [
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "douglas-dc-3-american-airlines-970018": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "dragon-skull-for-print-2371514": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "drillship-1577135": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "drone-iranian-arash-2-2227994": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "easter-island-rock-moai-statue-for-3d-print-2268878": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "eiffel-tower-1625177": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  },
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "elbit-hermes-450-israel-uav-957603": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "electric-driverless-bus-generic-1329411": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "electric-sport-motorcycle-1706862": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "embraer-e-jet-e175-e2-1446637": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "endoscope-1245188": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "evtol-flying-car-xpeng-x2-2003729": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "express-train-generic-1447345": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "eye-anatomy-cross-section-1511494": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "f-22-raptor-3d-model-1066396": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "factory-worker-orange-overalls-with-hardhat-standing-pose-1141010": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "farm-grain-storage-bin-1093737": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "farm-sprayer-generic-1492953": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "fedora-hat-931630": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "female-pelvis-skeleton-1023480": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "ferry-fast-ropax-4512-kriola-1397833": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "fighter-aircraft-saab-jas-39-gripen-1078094": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "fighter-eurofighter-typhoon-1084737": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "fighter-f-16-fighting-falcon-us-air-force-1046102": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "fim-92-stinger-set-1116334": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "fire-ashes-and-embers-1001746": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "fire-hydrant-nyc-3d-model-964266": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "fishing-trawler-1606885": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "flame-glass-award-trophy-1509510": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "flat-top-barge-1311275": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "flowering-cherry-tree-1435817": [
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "flying-air-taxi-toyota-evtol-2410838": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "food-delivery-man-rigged-1819627": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "fpv-drone-munition-set-with-3-warheads-2553662": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "fracking-gas-platform-1063417": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "fresh-mint-leaves-1545735": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "fresh-rosemary-1249249": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "fried-egg-1250236": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "front-load-washing-machine-white-1287003": [
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "fuel-cell-stack-980430": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "fuse-box-976397": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "gas-carrier-ship-1136779": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "generic-front-end-loader-919881": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "generic-hybrid-car-942006": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "generic-laptop-10-991157": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "generic-server-racks-set-989434": [
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "generic-servers-in-rack-3-989113": [
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "generic-servers-in-rack-989094": [
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "generic-thin-laptop-1428106": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "generic-tractor-detailed-interior-dirty-1374691": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "generic-wind-turbine-1096440": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "geothermal-power-plant-3d-model-1260647": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "giraffe-rigged-3d-model-1400507": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "glass-louvre-pyramid-1272188": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "gps-satellite-navstar-block-iif-933517": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "great-sphinx-of-giza-898890": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  },
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "great-sphinx-of-giza-for-3d-print-2611540": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "great-white-shark-jaw-bone-for-3d-print-2546218": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "green-alien-rigged-1635705": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "harry-dewolf-class-offshore-patrol-vessel-2247424": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "heavy-duty-truck-with-trailer-1380931": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "heavy-load-ship-1384172": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "helicopter-agustawestland-aw169-1211569": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "helicopter-robinson-r22-1041329": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "helicopter-sikorsky-s76-1065475": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "hesa-shahed-136-kamikadze-drone-2046457": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "hex-bolt-for-3d-print-2255018": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "high-speed-rail-bridge-section-1370125": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "hms-artful-ssns-submarine-1369772": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "hockey-goalkeeper-fully-equipped-rigged-1451129": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "hospital-bed-2-995873": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "hospital-building-1226681": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "human-brain-full-anatomy-1467456": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "human-brain-plastic-model-for-print-2285077": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "human-cardiovascular-system-full-body-1464130": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "human-ear-anatomy-structure-1645933": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "human-female-skeleton-1025019": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "human-full-respiratory-system-1469281": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "human-hand-bones-1023475": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "human-head-cardiovascular-system-1468284": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "human-head-full-anatomy-and-skin-1474081": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "human-internal-organs-1468295": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "human-knee-joint-anatomy-1619046": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "human-leg-bones-1023472": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "human-stomach-and-small-intestines-1469290": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "human-tooth-anatomy-1230174": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "humanoid-robot-male-poet-pose-2094967": [
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "humvee-m1151-desert-1106487": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "hydroelectric-dam-1362739": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "hypersonic-missile-agm-183a-arrw-1918598": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "hyundai-s-a2-electric-air-taxi-with-tilt-rotors-light-on-white-2453863": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "iai-eitan-uav-1036244": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "ice-cream-cone-1485059": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "ice-cream-pint-container-1072817": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "ice-cubes-909789": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  },
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "ice-train-927751": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "industrial-electrical-panel-6-976917": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "industrial-pipes-979191": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "industrial-power-diesel-generator-generic-1311283": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "information-kiosk-black-1215671": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "interim-armored-vehicle-stryker-m1126-1107927": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "ionic-column-greco-roman-1052262": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "ipad-pro-2020-129-inch-silver-1562907": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "ipad-pro-silver-962813": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "iphone-11-fully-disassembled-1647020": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "iss-zvezda-service-module-1642203": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "iv-fluid-solution-bag-dropper-stand-1458515": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "japanese-stone-lantern-for-print-2267503": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "jin-class-ballistic-missile-submarine-type-094-1521244": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "kamikaze-fpv-attack-drone-with-rocket-grey-2553804": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "katana-sword-1117547": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "kidney-clinical-anatomy-educational-for-print-2349914": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "kuka-kr-210-r3100-ultra-1074055": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "kuka-robot-k-1000-titan-1034991": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "kuka-robot-lbr-iiwa-7-r800-3d-model-934426": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "landing-craft-utility-class-1627-2-1033497": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "landing-rocket-booster-1365951": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "laparoscopic-instruments-set-1264985": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "leather-wallet-917257": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "lettuce-leaf-955821": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "liberty-bell-with-yoke-1423780": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "liebherr-ltm-1450-mobile-crane-rigged-1397696": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "ligature-braces-on-teeth-model-for-3d-print-2357119": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "light-aircraft-piper-pa-28-cherokee-978764": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "light-helicopter-control-panel-2-1041588": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "lion-cub-sitting-for-print-2350658": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "lng-cryogenic-storage-tank-1235551": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "lockheed-c-130-hercules-us-military-transport-aircraft-1121545": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "london-subway-train-s8-1305575": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "louvre-1272094": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "lower-teeth-medical-model-with-dental-implant-1428835": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "lunar-roving-vehicle-from-apollo-15-1269396": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "lung-anatomy-1214480": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "luxembourg-tram-urbos-1307562": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "m1-abrams-3d-model-1031832": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "m142-himars-multiple-rocket-launcher-desert-1848575": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "madrid-maersk-container-ship-loaded-1778895": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "mahanakhon-building-1478253": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "mai-tai-cocktail-1027536": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "main-switchboard-1974341": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  },
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "male-arm-full-anatomy-and-skin-1469602": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "male-crash-test-dummy-3d-model-966514": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "male-full-body-anatomy-and-skin-1467539": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "male-human-skull-1023427": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "male-leg-full-anatomy-and-skin-1466043": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "male-nervous-system-full-body-1458135": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "mark-v-special-operations-craft-2217488": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "mask-of-tutankhamun-1402555": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "medical-helicopter-1597419": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "medieval-knight-plate-armor-standing-with-zweihander-1521097": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "microscope-3d-model-924522": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "milanion-fp-5-loitering-munition-drone-with-jet-engine-2482012": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "military-ship-bridge-1574344": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "military-transport-aircraft-v-22-osprey-1093058": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "milk-carton-generic-1081314": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "milk-splash-spiral-1856443": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  },
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "modern-paramedic-ambulance-with-interior-1463230": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "modern-robot-1159558": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "morris-column-1469606": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "motor-boat-control-panel-1574353": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "motor-yacht-3d-model-1028709": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "motorised-conveyor-belt-1329640": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "mountain-bike-generic-2-1048691": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "mpv-4x4-bushmaster-camo-1305577": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "mri-scanner-philips-ingenia-1216883": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "mtv-trophy-1124013": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "narrow-body-airliner-flight-1792777": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "nasa-mission-control-room-space-center-1503696": [
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "nasams-missile-system-ready-to-attack-1965702": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "neuron-nerve-cell-anatomy-1327439": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "new-national-olympic-stadium-tokyo-field-hockey-1518313": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  },
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "new-york-bus-stop-967266": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "new-york-street-lamp-967278": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "nuclear-powered-attack-submarine-akula-class-1158203": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "nuclear-powered-icebreaker-yamal-1171989": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "nyc-passenger-ferry-boat-2260917": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "oasis-class-cruise-ship-oasis-of-the-seas-1334040": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "oculus-quest-2-standalone-vr-headset-with-controllers-1731836": [
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "oculus-rift-1011319": [
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "offshore-sailing-yacht-2-1048299": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "offshore-wind-power-turbine-generic-1227301": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "oil-gas-wellhead-2045481": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "oil-pump-jack-910161": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "oil-storage-tank-909456": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "oil-tanker-generic-1052807": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "old-ram-skull-with-twisted-horns-for-print-2349740": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "old-wooden-chest-945780": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "old-wooden-church-1424471": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "orchid-flower-896518": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "overload-distribution-power-transformer-1306764": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "pallet-jack-yellow-3d-model-926041": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "pallet-rack-section-1329657": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "panoramic-glass-elevator-1341398": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "party-horn-1388237": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "passive-speaker-1357157": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "photo-booth-cabin-digital-1410119": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "pickup-truck-generic-simple-interior-1464102": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "pile-of-french-fries-1139379": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "pink-macaron-1230796": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "plastic-chair-white-1828077": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "plastic-jersey-barrier-1496331": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "plastic-pallet-3d-model-921023": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "plastic-window-981263": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "plumeria-exotic-flower-1215948": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "polaroid-film-camera-917463": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "police-wooden-traffic-barricade-2343184": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "pontoon-boat-bennington-sx25-1382579": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "powered-wheelchair-1001732": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "professional-dj-media-player-and-mixer-pioneer-1241351": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "prosthetic-leg-999808": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "push-boat-ship-1118467": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "push-boat-ship-with-pontoon-barge-1311281": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "qatar-traditional-boat-1357949": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "qiang-217-autonomous-air-taxi-drone-white-2453751": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "quadcopter-fpv-drone-with-camera-and-battery-2553806": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "quadcopter-with-security-camera-1609060": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "rattlesnake-rigged-1398429": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "red-and-white-crowd-control-barriers-line-with-banners-2105703": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "red-balloon-with-ribbon-1251960": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  },
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "red-carpet-1472422": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "red-heart-shaped-foil-balloon-1815512": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "red-oak-old-tree-winter-1007063": [
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "remote-controlled-uas-rq-20b-puma-1227514": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "remote-controlled-uav-rq-11b-raven-1225658": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "retro-design-corded-landline-phone-1387633": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "revolver-916874": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "rice-combine-harvester-kubota-ar96-1508645": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "ringed-snake-brown-coiled-for-3d-print-2281814": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "road-grader-rigged-960154": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "roasted-turkey-3d-model-1027608": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "robot-two-finger-gripper-robotic-1426303": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "roman-emperor-bust-cast-bronze-for-3d-print-2279376": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "roof-mounted-stage-lights-1417914": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "rq-4-global-hawk-uav-997299": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  },
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "rubber-duck-for-print-2285086": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "russian-s-400-triumf-air-defense-system-vehicle-1238168": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "russian-uav-orlan-10-2000276": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "samsung-4k-suhd-js7000-series-smart-tv-55-inch-964894": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "samsung-tv-remote-control-3d-model-1362779": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "san-antonio-class-amphibious-transport-dock-1652261": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "scaffolding-965179": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "scalpel-kamikaze-drone-2177632": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "school-bus-simple-interior-1000542": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "school-desk-and-chair-1222969": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "sci-fi-astronaut-suit-black-1410965": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "sci-fi-dropship-landing-position-1543353": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "sci-fi-soldier-with-assault-rifle-for-3d-print-2287668": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "security-guards-booth-1370928": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "self-driving-drone-tractor-1420100": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "semi-automatic-pallet-wrapping-machine-1658016": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "semi-submersible-drilling-rig-1248496": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "semi-truck-with-trailer-generic-simple-interior-1521260": [
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "shell-perdido-oil-platform-1839899": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "shield-ai-mq-35-v-bat-drone-2562546": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "sikorsky-uh-60-black-hawk-us-military-utility-helicopter-1085902": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "silverware-set-1456447": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "slice-of-watermelon-1199544": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "small-sailing-yacht-1030893": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "smartphone-orange-generic-1428190": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "snow-leopard-cub-for-3d-print-2371787": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "soap-bubble-1255615": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  },
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "socket-screw-for-3d-print-2256877": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "sony-trinitron-kv-27s46-retro-crt-tv-1614329": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "sound-reinforcement-loudspeaker-1357165": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "soyuz-2-orbital-launch-vehicle-1770169": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "spacecraft-freedom-7-capsule-1286986": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "splashed-out-liquid-1000193": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  },
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "sport-sedan-generic-1530480": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "st-edwards-crown-904223": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "stage-curtain-1417929": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "statue-of-venus-de-milo-plaster-for-print-2285473": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "stealth-bomber-b-2-spirit-1127231": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "stealth-multirole-fighter-f-35-lightning-ii-1211595": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "street-lamp-3d-model-966965": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "subnotebook-silver-1379962": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  }
+ ],
+ "substation-1001940": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "sun-loungers-with-umbrella-1228533": [
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "super-heavy-saturn-v-rocket-1327471": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "surgeon-console-da-vinci-xi-1234460": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "switchblade-600-drone-1956112": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "sydney-opera-house-performing-arts-centre-1492942": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "t-72b3-soviet-main-battle-tank-1123019": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "tablet-1383773": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  },
+  {
+   "dir": "software-development",
+   "label": "Software &amp; Tech"
+  },
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  },
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "tactical-helmet-2-934929": [
+  {
+   "dir": "game-development",
+   "label": "Game Development"
+  }
+ ],
+ "tactical-quadrotor-stealthy-unmanned-aircraft-snipe-1229836": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "teddy-bear-1031643": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "telescopic-boom-lift-jlg-450aj-yellow-2-1016725": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "telescopic-handler-forklift-jcb-535-95-yellow-3-940143": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "terminal-high-altitude-area-defense-thaad-battle-position-1232884": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "terracotta-warrior-for-3d-print-2285073": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "three-masted-heavy-frigate-raised-sails-1846561": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "throne-chair-1348118": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "titanic-1464117": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  },
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "toilet-classic-white-1214493": [
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "tokyo-skytree-broadcasting-tower-1493319": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "torii-gate-itsukushima-shrine-1344019": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "tracked-excavator-920156": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "triangle-flag-banner-3-1005115": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  },
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "tribunes-or-bleachers-1367354": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "tunnel-boring-machine-1439281": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  },
+  {
+   "dir": "simulation",
+   "label": "Simulation"
+  }
+ ],
+ "turbofan-aircraft-engine-1019711": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "turbofan-aircraft-engine-cfm-international-cfm56-sectioned-1025331": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "turboprop-aircraft-engine-canada-pt6-sectioned-1028449": [
+  {
+   "dir": "aerospace",
+   "label": "Aerospace"
+  }
+ ],
+ "typhoon-class-submarine-900323": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "uav-ground-control-station-1735500": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "uav-ground-control-station-thrustmaster-joysticks-1742039": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "uav-suppressor-lpd-801-1941675": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "ultrasound-scanner-system-generic-3d-model-1293472": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "unmanned-aerial-vehicle-shahed-129-iran-1987176": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "unmanned-combat-air-vehicle-mq-9-reaper-uav-961845": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  },
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "us-army-transport-helicopter-ch-47-chinook-1214635": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "us-military-cargo-truck-m35a2-camo-1062741": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "us-nuclear-submarine-ohio-class-1174270": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "usns-bob-hope-1855185": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "uss-america-lha-6-1574355": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "variable-speed-pumped-storage-power-plant-1477097": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "vintage-camping-tent-2-1005056": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "virginia-class-submarine-ssn-774-1105313": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ],
+ "voyager-spacecraft-probe-1365112": [
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "warehouse-rack-921437": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "water-crown-splash-1233516": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  },
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "water-splash-in-air-1236284": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  },
+  {
+   "dir": "film-video-production",
+   "label": "Film &amp; Video"
+  }
+ ],
+ "water-storage-tower-1412722": [
+  {
+   "dir": "architecture",
+   "label": "Architecture"
+  }
+ ],
+ "water-treatment-plant-industrial-structure-1545766": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "wedding-present-997572": [
+  {
+   "dir": "event-management",
+   "label": "Events"
+  }
+ ],
+ "weitlaner-retractor-1250022": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "wheeled-steamboat-1144502": [
+  {
+   "dir": "maritime",
+   "label": "Maritime"
+  }
+ ],
+ "white-blank-plastic-foil-food-package-1232652": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "white-blood-cell-3d-model-1346854": [
+  {
+   "dir": "medical",
+   "label": "Medical"
+  }
+ ],
+ "white-camellia-flower-1284045": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "wind-turbine-inside-1284635": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "wireless-headphones-generic-1350193": [
+  {
+   "dir": "hardware",
+   "label": "Hardware"
+  }
+ ],
+ "wooden-constructor-car-for-3d-print-2280271": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "wooden-shipping-crate-921125": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "worker-wearing-boiler-suit-1141056": [
+  {
+   "dir": "synthetic-data",
+   "label": "Synthetic Data"
+  }
+ ],
+ "x-madis-anti-drone-system-1896205": [
+  {
+   "dir": "drones",
+   "label": "Drones &amp; UAV"
+  }
+ ],
+ "yellow-gerbera-flower-1235686": [
+  {
+   "dir": "advertising",
+   "label": "Advertising"
+  }
+ ],
+ "zebra-foal-for-3d-print-2372404": [
+  {
+   "dir": "3d-printing",
+   "label": "3D Printing"
+  }
+ ],
+ "zero-turn-lawn-mower-generic-1855646": [
+  {
+   "dir": "industrial-equipment",
+   "label": "Industrial"
+  }
+ ],
+ "zoysia-grass-982776": [
+  {
+   "dir": "virtual-reality",
+   "label": "VR &amp; AR"
+  }
+ ],
+ "zumwalt-class-destroyer-us-stealth-ship-1098036": [
+  {
+   "dir": "military-defense",
+   "label": "Military &amp; Defense"
+  }
+ ]
+}

@@ -36,6 +36,13 @@ import { versionFacts, mainFacts, factsHtml } from './lib/version-facts.mjs';
 import { imgAttrs, preloadHref, isTs, sponsorLinks } from './lib/thumbs.mjs';
 const SITE = 'https://3dmolierstudio.com';
 /*
+ * «Featured In» (07.12.2026): карточка из ручного отбора тематической страницы ведёт обратно на эту страницу.
+ * Карту пишет scripts/build-topic-featured.mjs. Файла нет - блока нет, карточка собирается как раньше.
+ */
+const TOPIC_FEATURED = (() => {
+  try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'topic-featured.json'), 'utf8')); } catch { return {}; }
+})();
+/*
  * Главный снимок через прокси шириной 800 (13.11.2026): в рамке он 311 px на телефоне (плотность 2) и 744 px
  * на компьютере. Без srcset: галерея (site.js) меняет кадр через src, а srcset бы его перебивал.
  * Полный кадр 1920 остаётся в data-orig - его берёт просмотр во весь экран.
@@ -641,6 +648,13 @@ export function hero(r) {
       + inds.map(s => `<a href="/industries/${s}/" class="chip chip--sm">${INDUSTRY_NAME[s] || s}</a>`).join('')
       + `</div></div>`
     : '';
+  // Тему, которая уже стоит чипом «Used In», не повторяем: одна ссылка на страницу с карточки достаточна.
+  const feat = (TOPIC_FEATURED[r.slug] || []).filter(t => !inds.includes(t.dir));
+  const featured = feat.length
+    ? `<div class="mp-industries"><div class="mp-field-label">Featured In</div><div class="mp-chip-row">`
+      + feat.map(t => `<a href="/industries/${t.dir}/" class="chip chip--sm">${t.label} selection</a>`).join('')
+      + `</div></div>`
+    : '';
 
   return `<section class="mp-hero-section"><div class="max-w-7xl mx-auto"><div class="mp-hero-grid">`
     + `<div class="hero-img-frame mp-hero-frame">`
@@ -668,7 +682,7 @@ export function hero(r) {
     + `<a href="${esc(r.ts_url)}" target="_blank" rel="noopener" class="btn-primary mp-btn-center">Buy on TurboSquid</a>`
     + `<a href="/categories/${r.category}/" class="btn-ghost mp-btn-browse">Browse ${esc(r.category_name)} Models</a>`
     + `</div>`
-    + industries
+    + industries + featured
     + `</div></div></div></section>`;
 }
 
