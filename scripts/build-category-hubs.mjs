@@ -376,7 +376,8 @@ function renderPage(cat, catDisp, page, total, models, heroHtml, totalCount) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(title)}</title>
 <meta name="description" content="Browse ${esc(catDisp)} 3D models by 3D Molier. Real-world scale, clean topology, PBR materials, all popular formats. Page ${page} of ${total}.">
-<link rel="canonical" href="${canonical}">
+<link rel="canonical" href="${canonical}">${page > 1 ? `
+<meta name="robots" content="noindex, follow">` : ``}
 ${social}
 ${preload}
 ${relLinks}

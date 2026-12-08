@@ -172,7 +172,7 @@ export function toContentFields(r) {
     specs: s ? {
       polygons: s.polygons, vertices: s.vertices, geometry: s.geometry,
       textures: s.textures, textureSizes: s.textureSizes || [],
-      unwrappedUVs: s.unwrappedUVs || '', dimensions: s.dimensions || '',
+      unwrappedUVs: s.unwrappedUVs || '', dimensions: s.dimensions || '', formats: s.formats || [],
     } : null,
     // Размер оригинала из Википедии (фаза 3) - отдельно от specs: это не замер модели
     realSize: r.real_size || null,

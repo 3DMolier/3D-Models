@@ -173,7 +173,7 @@ console.log(`Категории на диске: ${allCats.length}, в карт�
     const entries = [];
     let missing = 0;
     for (const s of subs) {
-      for (let p = 1; p <= s.pages; p++) {
+      for (let p = 1; p <= 1; p++) { // 08.12.2026: /page/N/ под noindex, в карту идёт только первая страница
         const rel = p === 1 ? `categories/${s.cat}/${s.sub}` : `categories/${s.cat}/${s.sub}/page/${p}`;
         if (!fs.existsSync(path.join(ROOT, rel, 'index.html'))) { missing++; continue; }
         entries.push(urlEntry(`${BASE}/${rel}/`, 'weekly', p === 1 ? '0.85' : '0.6'));
@@ -223,6 +223,7 @@ for (const [dir, file, freq, prio] of [
       // (redirect-empty-pagination.mjs). Файл на диске есть, но вести на него
       // поисковик нельзя: в сайтмапе должны стоять только конечные адреса.
       if (/http-equiv="refresh"/i.test(fs.readFileSync(path.join(pageDir, String(n), 'index.html'), 'utf8'))) continue;
+      continue; // 08.12.2026: /page/N/ под noindex, в карту не идёт
       entries.push(urlEntry(`${BASE}/${dir}/${x}/page/${n}/`, freq, '0.5'));
     }
   }
@@ -264,6 +265,7 @@ for (const f of OBSOLETE) {
       // (redirect-empty-pagination.mjs). Файл на диске есть, но вести на него
       // поисковик нельзя: в сайтмапе должны стоять только конечные адреса.
       if (/http-equiv="refresh"/i.test(fs.readFileSync(path.join(pageDir, String(n), 'index.html'), 'utf8'))) continue;
+      continue; // 08.12.2026: /page/N/ под noindex, в карту не идёт
       urls.push(`  <url>\n    <loc>${BASE}/categories/${cat}/page/${n}/</loc>\n    <lastmod>${LM.lastmodFor(`/categories/${cat}/page/${n}/`)}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.5</priority>\n  </url>`);
     }
   }

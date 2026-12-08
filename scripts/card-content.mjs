@@ -727,8 +727,19 @@ export function specRows(f, name, cat, catSlug, price, opts = {}) {
     const cell = realSizeCell(f.realSize);
     if (cell) rows.push(['Real-world size', cell]);
   }
-  const nat = nativeOf(name);
-  rows.push(['Native', esc(nat.native)]);
+  /*
+   * 08.12.2026: если в записи есть настоящий список форматов с листинга TurboSquid (specs.formats, ~5,8 тыс.
+   * карточек), показываем его, а не правило по названию: у линейки «for 3D Print» листинг содержит STL, а
+   * правило рисовало MAX, FBX, OBJ, Blender и «Native 3ds Max». Строка Native остаётся, только если родная
+   * программа из правила действительно есть в настоящем списке.
+   */
+  const realFmt = (s && Array.isArray(s.formats) ? s.formats : []).map(x => String(x).trim()).filter(Boolean);
+  const nat0 = nativeOf(name);
+  const natApp = (String(nat0.native).match(/^(3ds Max|Maya|Blender|Cinema 4D)/) || [])[1];
+  const nat = realFmt.length
+    ? { native: natApp && realFmt.some(x => x.startsWith(natApp)) ? nat0.native : null, formats: realFmt.join(', ') }
+    : nat0;
+  if (nat.native) rows.push(['Native', esc(nat.native)]);
   /*
    * Форматы - отдельными плашками, а не одной строкой через запятую. Правило
    * жило в заплатке fix-formats-tags.mjs и при пересборке потерялось бы на
@@ -760,7 +771,7 @@ export function specRows(f, name, cat, catSlug, price, opts = {}) {
    * убирать, а не подпирать.
    */
   if (/stemcell/i.test(String(f.cert || ''))) rows.push(['PBR', 'Yes']);
-  else if (yr) rows.push(['PBR', yr >= 2023 ? 'Yes' : 'No']);
+  // 08.12.2026: догадка по году убрана (в разборе: «PBR: Yes» при нуле текстур). Нет данных о материалах - нет строки.
   /*
    * Две строки, а не одна. Прежняя «Rigged version» описывала ТЕКУЩИЙ вариант,
    * а читалась как ответ про товар: у Air France Airbus A380 сверху стояли
@@ -1055,6 +1066,11 @@ ${chosen.map(([q, a]) => `          <h3 class="mp-faq-q">${q}</h3>\n          <p
  * изменения, а Google видел товар, у которого дата публикации меняется каждый
  * день. Нет настоящей даты - не показываем никакой.
  */
+/*
+ * 08.12.2026: строка «Updated ...» и dateModified с карточек убраны. Дата бралась из журнала хешей и менялась
+ * от любой правки шаблона (30.11 она стала одной на 38 тыс. страниц) - читатель и Google видели «обновлено»
+ * там, где модель не менялась. Остаётся «Published» - настоящая дата из отчёта TurboSquid.
+ */
 export function dateLine(f, updatedIso, updatedHuman, publishedIso) {
   const d = publishedIso ? new Date(publishedIso) : null;
   const listed = d && !isNaN(d) ? d.toISOString().slice(0, 10) : null;
@@ -1063,8 +1079,6 @@ export function dateLine(f, updatedIso, updatedHuman, publishedIso) {
           <span class="mp-meta-by">By <a href="/about/" rel="author">3D Molier studio</a></span>${listed ? `
           <span class="mp-meta-sep">&#183;</span>
           <span>Published <time datetime="${listed}">${listedHuman}</time></span>` : ''}
-          <span class="mp-meta-sep">&#183;</span>
-          <span>Updated <time datetime="${updatedIso}">${updatedHuman}</time></span>
         </div>`;
 }
 
@@ -1080,7 +1094,6 @@ export function pageSchema({ name, slug, cat, catSlug, desc, hero, f, site, upda
     description: trimAtSentence(plain(desc), 300),
     primaryImageOfPage: hero,
     inLanguage: 'en',
-    dateModified: updatedIso,
     isPartOf: { '@id': site + '/#website' },
     about: { '@type': 'Thing', name: plain(cat) },
     author: { '@id': site + '/#organization' },   // 30.11.2026: текст карточки не рукопись автора - подпись студии

@@ -1,7 +1,11 @@
 {
  "enabled": true,
- "min_sales": 20,
+ "min_sales": 30,
  "page_dates": true,
- "why": "30.11.2026: индекс только по внешним доказательствам - в индексе Google, показы, ролик, своя галерея, продаж от min_sales; текст ночной смены сам по себе не открывает карточку. Откат: hand_desc_counts true, min_sales 3. См. scripts/lib/index-policy.mjs",
- "hand_desc_counts": false
+ "why": "08.12.2026: индекс сжат до сильных доказательств - сейчас в индексе Google, внешние ссылки, ролик, ручной отбор темы, продаж от 30; карточки с неработающей главной картинкой закрыты до починки. Показы когда-либо и своя галерея больше не открывают. Откат к 30.11: evidence_counts и gallery_counts true, featured_counts и broken_image_closes false, min_sales 20. См. scripts/lib/index-policy.mjs",
+ "hand_desc_counts": false,
+ "evidence_counts": false,
+ "gallery_counts": false,
+ "featured_counts": true,
+ "broken_image_closes": true
 }

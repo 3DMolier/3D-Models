@@ -42,7 +42,21 @@ const read = (f, dflt) => { try { return JSON.parse(fs.readFileSync(path.join(RO
  *   - своя галерея со студии, которой нет на TurboSquid (model-gallery.json);
  *   - продаж на TurboSquid не меньше min_sales.
  */
-export const POLICY = Object.assign({ enabled: false, min_sales: 3, page_dates: false, hand_desc_counts: true }, read('index-policy.json', {}));
+/*
+ * ПРАВИЛО С 08.12.2026 (разбор reports/site-audit-2026-12-08.md, добро основателя «сжимай индекс»).
+ * 6 015 открытых карточек - всё ещё много для домена без ссылок: в индексе Google 739, а по выборке у
+ * большинства открытых продаж 0-2. Сжимаем до карточек с сильным доказательством:
+ *   - сейчас в индексе Google; ведут внешние ссылки; ролик; продаж не меньше min_sales (30);
+ *   - ручной отбор тематической страницы (data/topic-featured.json) - на карточку ведёт наша сильная страница.
+ * Выключатели в data/index-policy.json:
+ *   evidence_counts  - «показы когда-либо» открывают карточку (теперь false: показ в 2026 году ничего не доказывает);
+ *   gallery_counts   - своя галерея открывает карточку (теперь false: кадры студии те же, что на TurboSquid);
+ *   featured_counts  - ручной отбор темы открывает карточку (true);
+ *   broken_image_closes - карточка с неработающей главной картинкой (data/broken-images.json) закрыта до починки.
+ * Откат к правилу 30.11: evidence_counts и gallery_counts true, featured_counts и broken_image_closes false, min_sales 20.
+ */
+export const POLICY = Object.assign({ enabled: false, min_sales: 3, page_dates: false, hand_desc_counts: true,
+  evidence_counts: true, gallery_counts: true, featured_counts: false, broken_image_closes: false }, read('index-policy.json', {}));
 const evidence = new Set(read('search-evidence.json', { slugs: [] }).slugs || []);
 const keysOf = o => new Set(Object.keys((o && o.links) || o || {}));
 const indexedNow = new Set(read('gsc-indexed.json', { slugs: [] }).slugs || []);
@@ -51,11 +65,16 @@ const ownGallery = keysOf(read('model-gallery.json', {}));
 // Карточки, на которые ведут наши внешние ссылки (старый сайт github.io и др.) - фаза 3 аудита 30.11.2026.
 const linkedFrom = new Set(read('external-links.json', { slugs: [] }).slugs || []);
 
+const featured = keysOf(read('topic-featured.json', {}));
+const brokenImage = new Set(read('broken-images.json', { slugs: [] }).slugs || []);
+
 export function isIndexable(r) {
   if (!POLICY.enabled) return true;
   if (POLICY.hand_desc_counts && (Array.isArray(r.hand_desc) ? r.hand_desc.length : r.hand_desc)) return true;
-  if (indexedNow.has(r.slug) || evidence.has(r.slug)) return true;
-  if (withVideo.has(r.slug) || ownGallery.has(r.slug) || linkedFrom.has(r.slug)) return true;
+  if (POLICY.broken_image_closes && brokenImage.has(r.slug)) return false;
+  if (indexedNow.has(r.slug) || (POLICY.evidence_counts && evidence.has(r.slug))) return true;
+  if (withVideo.has(r.slug) || (POLICY.gallery_counts && ownGallery.has(r.slug)) || linkedFrom.has(r.slug)) return true;
+  if (POLICY.featured_counts && featured.has(r.slug)) return true;
   return Number(r.sales || 0) >= POLICY.min_sales;
 }
 

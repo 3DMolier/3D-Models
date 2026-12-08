@@ -221,7 +221,8 @@ function renderPage(o) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${canonical}">
+<link rel="canonical" href="${canonical}">${page > 1 ? `
+<meta name="robots" content="noindex, follow">` : ``}
 ${social}
 ${models.length ? preloadTag(models[0].img || PLACEHOLDER, { showcase: page === 1 }) : ''}
 ${rel}

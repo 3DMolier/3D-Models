@@ -216,7 +216,8 @@ function shell0(title, desc, canonical, body, extraHead = '') {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${canonical}">
+<link rel="canonical" href="${canonical}">${/\/page\/\d+\/$/.test(canonical) ? `
+<meta name="robots" content="noindex, follow">` : ``}
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
