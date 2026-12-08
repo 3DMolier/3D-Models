@@ -122,6 +122,11 @@ const INDUSTRIES = [
     img: P + 'NP/XxwEyV/CI/controlroom3dsmodel002/jpg/1710241649/1920x1080/fit_q87/02050978750f1bfc96c71e54bc3bdb21b6db13b1/controlroom3dsmodel002.jpg' },
   { key: 'advertising', name: 'Advertising', slug: 'airbus-a220-300-detailed-interior-1608806',
     img: P + 'Dd/iu4yW6/Je/tostitos_tortilla_chips_bag_set_003/jpg/1787169829/1920x1080/fit_q87/d9f113962c1ce152b827a0aa74609aaba5457739/tostitos_tortilla_chips_bag_set_003.jpg' },
+  // Четыре новые тематические страницы (08.12.2026): в меню шапки их нет, главная на них не вела.
+  { key: 'drones', name: 'Drones & UAVs', slug: 'aai-rq-7-shadow-uav-969532' },
+  { key: 'maritime', name: 'Maritime', slug: 'araho-freezer-processor-factory-trawler-1513420' },
+  { key: 'industrial-equipment', name: 'Industrial Equipment', slug: 'bakery-foods-packaging-machine-1350965' },
+  { key: 'synthetic-data', name: 'Synthetic Data', slug: '20-ft-iso-container-white-955965' },
 ];
 
 // ── Подборки ─────────────────────────────────────────────────────────────────

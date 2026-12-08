@@ -33,13 +33,45 @@ export const sectionText = id => { const t = load()[id]; return t && t.lead ? t 
 /** Первый абзац (уже экранированный, с подставленным числом) или '' - тогда генератор оставляет прежнюю строку. */
 export const sectionLead = (id, count) => { const t = sectionText(id); return t ? esc(fill(t.lead, count)) : ''; };
 
+/*
+ * Ссылки из раздела на тематические страницы /industries/<тема>/ с ручным отбором (08.12.2026).
+ * Четыре новые темы (drones, maritime, industrial-equipment, synthetic-data) не стоят в меню шапки,
+ * и из разделов на них никто не вёл. Ключ - id раздела, значение - [папка темы, подпись].
+ */
+const T = {
+  drones: ['drones', 'Drones and UAVs'], maritime: ['maritime', 'Maritime'],
+  industrial: ['industrial-equipment', 'Industrial equipment'], synthetic: ['synthetic-data', 'Synthetic data'],
+  military: ['military-defense', 'Military and defense'], aerospace: ['aerospace', 'Aerospace'],
+  simulation: ['simulation', 'Simulation'], medical: ['medical', 'Medical'], architecture: ['architecture', 'Architecture'],
+};
+const RELATED_TOPICS = {
+  'aircraft': [T.drones, T.aerospace, T.military],
+  'aircraft/drones': [T.drones],
+  'ships': [T.maritime, T.military],
+  'industrial-equipment': [T.industrial, T.synthetic],
+  'tools': [T.industrial],
+  'containers-storage': [T.industrial, T.maritime],
+  'vehicles': [T.simulation, T.synthetic],
+  'military-vehicles': [T.military, T.simulation],
+  'weapons': [T.military],
+  'space-scifi': [T.aerospace],
+  'medical-3d-models': [T.medical],
+  'architecture-landmarks': [T.architecture],
+};
+const relatedTopics = id => {
+  const list = (RELATED_TOPICS[id] || []).filter(([dir]) => fs.existsSync(path.join(ROOT, 'industries', dir, 'index.html')));
+  return list.length
+    ? `<p class="cat-about-topics">Hand-picked selections: ${list.map(([dir, name]) => `<a href="/industries/${dir}/">${name}</a>`).join(', ')}.</p>`
+    : '';
+};
+
 /** Блок под сеткой: заголовок и абзацы. '' - текста нет. */
 export function sectionAbout(id, count) {
   const t = sectionText(id);
   if (!t || !(t.body || []).length) return '';
   return `<section class="page-section cat-about"><div class="max-w-7xl mx-auto">`
     + `<h2 class="section-h2 cat-about-h2">${esc(t.h2)}</h2>`
-    + `<div class="cat-about-text">${t.body.map(p => `<p>${esc(fill(p, count))}</p>`).join('')}</div>`
+    + `<div class="cat-about-text">${t.body.map(p => `<p>${esc(fill(p, count))}</p>`).join('')}${relatedTopics(id)}</div>`
     + `</div></section>`;
 }
 
