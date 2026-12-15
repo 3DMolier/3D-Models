@@ -1,0 +1,16 @@
+const models = {
+  "tank-abrams-x-grey-2083656": [
+    "abrams-x",
+    "Abrams X"
+  ],
+  "combat-m4-sherman-tank-2264773": [
+    "m4-sherman",
+    "M4 Sherman"
+  ]
+};
+export function playableVersion(slug){
+ const pair=Object.hasOwn(models,slug)&&models[slug];
+ if(!pair)return '';
+ const [route,name]=pair;
+ return '<div class="mp-industries" data-playable-version><div class="mp-field-label">Game asset</div><p>A playable version of this model is available separately for Unreal Engine 5.7.</p><a class="btn-ghost mp-btn-browse" href="/game-assets/'+route+'/">Explore '+name+' for Unreal Engine</a></div>';
+}

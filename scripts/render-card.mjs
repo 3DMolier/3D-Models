@@ -496,6 +496,8 @@ const PLACEHOLDER = '/assets/og/3d-molier-og.jpg';
  * карточку. Их картинки и подписи лежат в записи, выводить их здесь заново не
  * нужно: подпись «Swimming Pose» решается один раз, в lib/variant-label.mjs.
  */
+import { playableVersion } from './lib/playable-versions.mjs';
+
 export function hero(r) {
   const alt = esc(nm(r)) + ' 3D model preview';
   // Первым в галерее идёт сама модель, дальше варианты.
@@ -682,6 +684,7 @@ export function hero(r) {
     + `<a href="${esc(r.ts_url)}" target="_blank" rel="noopener" class="btn-primary mp-btn-center">Buy on TurboSquid</a>`
     + `<a href="/categories/${r.category}/" class="btn-ghost mp-btn-browse">Browse ${esc(r.category_name)} Models</a>`
     + `</div>`
+    + playableVersion(r.slug)
     + industries + featured
     + `</div></div></div></section>`;
 }
