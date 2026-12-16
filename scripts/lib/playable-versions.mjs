@@ -1,4 +1,5 @@
 const models = {
+  "t-72b3-soviet-main-battle-tank-1123019": ["t-72b3", "T-72B3"],
   "tank-abrams-x-grey-2083656": [
     "abrams-x",
     "Abrams X"
