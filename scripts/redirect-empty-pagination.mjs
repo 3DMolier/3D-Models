@@ -60,6 +60,42 @@ function stub(target, title, noindex = false) {
     + '</body></html>';
 }
 
+// Карта поиска исключает noindex. Для навигации нужны все созданные страницы.
+// Проверяем оба перечня до записи. При рассинхронизации не сворачиваем страницы.
+function activePages(collections) {
+  const name = collections ? 'collections' : 'subcategories';
+  const file = collections ? '.tmp/collection-pages.json' : 'data/subcategories.json';
+  const rows = JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8'));
+  if (!Array.isArray(rows) || !rows.length) throw Error('Empty inventory: ' + file);
+  const live = new Set(collections ? ['/collections/'] : []);
+  const heads = new Set(live);
+  for (const row of rows) {
+    const parts = collections ? [row.slug] : [row.cat, row.sub];
+    if (!parts.every(s => typeof s === 'string' && /^[a-z0-9-]+$/.test(s))
+        || !Number.isSafeInteger(row.pages) || row.pages < 1) throw Error('Invalid inventory: ' + file);
+    const home = (collections ? '/collections/' : '/categories/') + parts.join('/') + '/';
+    if (heads.has(home)) throw Error('Duplicate section: ' + home);
+    heads.add(home);
+    for (let n = 1; n <= row.pages; n++) {
+      const url = n === 1 ? home : home + 'page/' + n + '/';
+      const html = fs.readFileSync(path.join(ROOT, url, 'index.html'), 'utf8');
+      const next = html.match(/<a href="([^"]+)"[^>]*rel="next"/i)?.[1];
+      if (/http-equiv="refresh"/i.test(html) || !html.includes('href="/models/')
+          || !html.includes('rel="canonical" href="' + SITE + url + '"')
+          || next !== (n < row.pages ? home + 'page/' + (n + 1) + '/' : undefined))
+        throw Error('Invalid pagination: ' + url);
+      live.add(url);
+    }
+  }
+  const xml = fs.readFileSync(path.join(ROOT, 'sitemaps', 'sitemap-' + name + '.xml'), 'utf8');
+  const listed = new Set([...xml.matchAll(/<loc>https:\/\/3dmolierstudio\.com(\/[^<]+)<\/loc>/g)].map(m => m[1]));
+  if (listed.size !== heads.size || [...heads].some(u => !listed.has(u)))
+    throw Error('Inventory and index disagree: ' + name);
+  return live;
+}
+const currentSubs = activePages(false);
+const currentCollections = activePages(true);
+
 let done = 0, already = 0, skippedNonEmpty = 0;
 const perCat = {};
 for (const [slug, models] of Object.entries(cc.counts)) {
@@ -113,27 +149,9 @@ for (const [slug, models] of Object.entries(cc.counts)) {
   } else console.log('\nbrowse: сайтмапа нет, страницы не трогаю');
 }
 
-/*
- * ── подкатегории ────────────────────────────────────────────────────────────
- *
- * 13.09.2026. Тот же осадок, но этажом ниже. Подкатегории пересобрались на 124
- * страницы, а на диске их лежало 1 105 - остальные от прежних сборок, когда
- * каталог был вдвое больше. И они НЕ пустые: показывают старую сетку, где
- * плитки ведут на карточки, свёрнутые с тех пор в заглушки. Проверка
- * check-unknown-tiles насчитала таких плиток 996.
- *
- * Живые адреса берём из sitemap-subcategories.xml - его пишет тот же прогон,
- * что и сами страницы. Чего в нём нет, того генератор больше не создаёт.
- *
- * Условие «страница пустая» здесь не годится: осиротевшие как раз полны
- * устаревших плиток. Отсутствие в сайтмапе - признак сам по себе достаточный.
- */
+// Подкатегории, включая следующие страницы.
 {
-  const sm = path.join(ROOT, 'sitemaps', 'sitemap-subcategories.xml');
-  const live = new Set();
-  if (fs.existsSync(sm)) {
-    for (const m of fs.readFileSync(sm, 'utf8').matchAll(/<loc>https?:\/\/[^/]+(\/categories\/[^<]+)<\/loc>/g)) live.add(m[1]);
-  }
+  const live = currentSubs;
   let sdone = 0, salready = 0;
   if (live.size) {
     const cats = fs.readdirSync(path.join(ROOT, 'categories'), { withFileTypes: true })
@@ -167,23 +185,9 @@ for (const [slug, models] of Object.entries(cc.counts)) {
   } else console.log('\nподкатегории: сайтмапа нет, страницы не трогаю');
 }
 
-/*
- * ── подборки ────────────────────────────────────────────────────────────────
- *
- * 16.09.2026, третий этаж той же лестницы. Подборки пересобрались на 101
- * страницу, а на диске лежало 134. Лишние показывают старую сетку, где часть
- * плиток ведёт на карточки, свёрнутые с тех пор в заглушки.
- *
- * Живые адреса - из sitemap-collections.xml, его пишет refresh-sitemaps в том
- * же прогоне. Условие «страница пустая» здесь снова не годится: осиротевшие
- * полны устаревших плиток.
- */
+// Коллекции, включая следующие страницы.
 {
-  const sm = path.join(ROOT, 'sitemaps', 'sitemap-collections.xml');
-  const live = new Set();
-  if (fs.existsSync(sm)) {
-    for (const m of fs.readFileSync(sm, 'utf8').matchAll(/<loc>https?:\/\/[^/]+(\/collections\/[^<]*)<\/loc>/g)) live.add(m[1]);
-  }
+  const live = currentCollections;
   let cdone = 0, calready = 0;
   const dir = path.join(ROOT, 'collections');
   if (live.size && fs.existsSync(dir)) {

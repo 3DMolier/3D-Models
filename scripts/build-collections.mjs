@@ -304,6 +304,7 @@ function featuredPicks(n) {
 }
 
 // ---- страницы тем ----
+const activeThemes = [];
 let themePages = 0, orphanStubs = 0;
 for (const [slug, name, icon, , desc] of THEMES) {
   const list = byTheme.get(slug) || [];
@@ -348,6 +349,7 @@ ${part.map(m => card(m, name)).join('\n')}
     fs.writeFileSync(path.join(dir, 'index.html'),
       shell(title, `${desc} ${list.length} collection products by 3D Molier.`, canonical, body,
         itemListSchema(name, canonical, part)), 'utf8');
+    if (page === total) activeThemes.push({ slug, pages: total });
     themePages++;
   }
 
@@ -503,15 +505,19 @@ for (const slug of OLD) {
   stubs++;
 }
 
+// Полный перечень страниц нужен для проверки старых URL, включая noindex.
+if (!activeThemes.length) throw new Error('Empty collection inventory');
+fs.mkdirSync(path.join(ROOT, '.tmp'), { recursive: true });
+fs.writeFileSync(path.join(ROOT, '.tmp', 'collection-pages.json'), JSON.stringify(activeThemes));
+
 // ---- сайтмап ----
 const urls = [`  <url>\n    <loc>${BASE}/collections/</loc>\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`];
 for (const [slug] of THEMES) {
   const list = byTheme.get(slug) || [];
   if (!list.length) continue;
-  const total = Math.ceil(list.length / PER);
-  for (let p = 1; p <= total; p++) {
-    const loc = p === 1 ? `${BASE}/collections/${slug}/` : `${BASE}/collections/${slug}/page/${p}/`;
-    urls.push(`  <url>\n    <loc>${loc}</loc>\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${p === 1 ? '0.7' : '0.5'}</priority>\n  </url>`);
+  { // В XML только открытая первая страница.
+    const loc = BASE + '/collections/' + slug + '/';
+    urls.push(`  <url>\n    <loc>${loc}</loc>\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.7</priority>\n  </url>`);
   }
 }
 fs.writeFileSync(path.join(ROOT, 'sitemaps', 'sitemap-collections.xml'),
