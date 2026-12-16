@@ -59,6 +59,8 @@ export const POLICY = Object.assign({ enabled: false, min_sales: 3, page_dates: 
   evidence_counts: true, gallery_counts: true, featured_counts: false, broken_image_closes: false }, read('index-policy.json', {}));
 const evidence = new Set(read('search-evidence.json', { slugs: [] }).slugs || []);
 const keysOf = o => new Set(Object.keys((o && o.links) || o || {}));
+// Проверенный список существующих карточек с поисковым спросом.
+const keep = new Set(read('index-keep.json', []));
 const indexedNow = new Set(read('gsc-indexed.json', { slugs: [] }).slugs || []);
 const withVideo = new Set([...keysOf(read('model-video-page.json', {})), ...keysOf(read('video-card-links.json', {}))]);
 const ownGallery = keysOf(read('model-gallery.json', {}));
@@ -72,7 +74,7 @@ export function isIndexable(r) {
   if (!POLICY.enabled) return true;
   if (POLICY.hand_desc_counts && (Array.isArray(r.hand_desc) ? r.hand_desc.length : r.hand_desc)) return true;
   if (POLICY.broken_image_closes && brokenImage.has(r.slug)) return false;
-  if (indexedNow.has(r.slug) || (POLICY.evidence_counts && evidence.has(r.slug))) return true;
+  if (keep.has(r.slug) || indexedNow.has(r.slug) || (POLICY.evidence_counts && evidence.has(r.slug))) return true;
   if (withVideo.has(r.slug) || (POLICY.gallery_counts && ownGallery.has(r.slug)) || linkedFrom.has(r.slug)) return true;
   if (POLICY.featured_counts && featured.has(r.slug)) return true;
   return Number(r.sales || 0) >= POLICY.min_sales;

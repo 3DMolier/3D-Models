@@ -17,6 +17,10 @@ import { execFileSync } from 'node:child_process';
 import { ROOT } from './lib/paths.mjs';
 import { createLastmod } from './lib/lastmod.mjs';
 const SM = path.join(ROOT, 'sitemaps');
+// Preserve the index date unless the image map itself changes.
+const imageBefore = new Map(fs.readdirSync(SM).filter(f => /^image-sitemap-\d+\.xml$/.test(f))
+  .map(f => [f, fs.readFileSync(path.join(SM, f))]));
+const imageChanged = f => !imageBefore.get(f)?.equals(fs.readFileSync(path.join(SM, f)));
 const BASE = 'https://3dmolierstudio.com';
 /*
  * lastmod - ДАТА, КОГДА СОДЕРЖИМОЕ ДЕЙСТВИТЕЛЬНО МЕНЯЛОСЬ, а не «сегодня».
@@ -324,7 +328,6 @@ const ORDER = ['sitemap-main.xml', 'sitemap-priority.xml', 'sitemap-categories.x
   'image-sitemap-1.xml', 'image-sitemap-2.xml'];
 const present = ORDER.filter(f => fs.existsSync(path.join(SM, f)));
 const isImg = f => f.startsWith('image-sitemap');
-// у image-сайтмапов lastmod оставляем прежний (картинки не менялись)
 const oldIdx = fs.existsSync(path.join(ROOT, 'sitemap-index.xml')) ? fs.readFileSync(path.join(ROOT, 'sitemap-index.xml'), 'utf8') : '';
 const oldLm = f => (oldIdx.match(new RegExp(`${f}</loc>\\s*<lastmod>([^<]+)</lastmod>`)) || [, TODAY])[1];
 
@@ -339,7 +342,7 @@ const newestIn = f => {
 };
 
 const idx = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-  present.map(f => `  <sitemap>\n    <loc>${BASE}/sitemaps/${f}</loc>\n    <lastmod>${isImg(f) ? oldLm(f) : newestIn(f)}</lastmod>\n  </sitemap>`).join('\n') +
+  present.map(f => `  <sitemap>\n    <loc>${BASE}/sitemaps/${f}</loc>\n    <lastmod>${isImg(f) ? (imageChanged(f) ? TODAY : oldLm(f)) : [oldLm(f), newestIn(f)].sort().pop()}</lastmod>\n  </sitemap>`).join('\n') +
   `\n</sitemapindex>\n`;
 fs.writeFileSync(path.join(ROOT, 'sitemap-index.xml'), idx, 'utf8');
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), idx, 'utf8');

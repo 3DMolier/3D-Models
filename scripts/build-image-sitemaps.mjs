@@ -36,7 +36,9 @@ for (const slug of fs.readdirSync(M)) {
   if (h.includes('http-equiv="refresh"')) { stubs++; continue; }   // заглушка
   if (isNoindexHead(h)) { stubs++; continue; }                      // карточка под noindex
   const img = (h.match(/property="og:image" content="([^"]+)"/) || [])[1];
-  if (!img) continue;
+  // Не отправлять общую заглушку и относительные адреса изображений.
+  if (!img || !URL.canParse(img) || !['https:', 'http:'].includes(new URL(img).protocol)
+      || new URL(img).pathname === '/assets/og/3d-molier-og.jpg') continue;
   const t = (h.match(/<title>([^<]*)</) || [])[1] || '';
   rows.push({ slug: copy(slug), img: copy(img), t: copy(t.split(' | ')[0]) });
 }
