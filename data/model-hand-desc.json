@@ -18443,7 +18443,7 @@
  "volkswagen-beetle-1966-simple-interior-blue-2-994589": [
   "The rounded mid-sixties Beetle with bulging headlamps, running boards and a sloping engine lid over its air-cooled rear motor. Volkswagen Beetle 1966 Simple Interior Blue 2 uses 135,665 polygons over 139,819 vertices, with chrome bumpers and a basic cabin. The simple interior shows seats, dash and steering wheel through the glass without the cost of a full cockpit.",
   "Light blue paint, chrome trim and tire sidewalls are textured with 20 maps at 4096 x 4096 and 2048 x 2048. Clean UV islands accept road dust, rust bubbles or flower stickers for a hippie era look. TurboSquid approved the car at CheckMate Pro after checking scale and part hierarchy.",
-  "Eight versions cost $99 each, and none of them differs from this car in polygon count. Red, white, black and a second blue paint use 19 textures, while Classic, Vintage and Iconic builds round out the set. Since Volkswagen owns the design, the car is licensed for editorial use such as articles, museum displays and documentaries."
+  "The nine listings include red, white and black paint options alongside the blue cars and the Classic, Vintage and Iconic versions. The two blue cars with identical names have distinct TurboSquid product numbers, 995695 and 1603224. The Volkswagen design carries an editorial license for uses such as museum displays and documentaries."
  ],
  "warehouse-rack-921437": [
   "A tall steel pallet rack with perforated upright frames, horizontal load beams and decking on every storage level. Warehouse Rack is unusually dense at 359,572 polygons over 358,290 vertices, with bolts, base plates and bracing modeled. Rows of them repeat down an aisle, so the frames read best from a low, forklift-height camera.",
@@ -21298,7 +21298,7 @@
  "road-sweeper-vehicle-1574354": [
   "The Road Sweeper is a compact municipal cleaning truck with a short cab, a hopper body and rotating side brushes. Its 245,021 polygons and 276,626 vertices form a subdivision mesh built for smooth curves rather than hard facets. The cab glass, the bristle rings and the suction nozzle stay rounded even when the camera comes in close.",
   "Paint, rubber and bristles live in the materials, which makes recoloring the body into a city livery quick. Non-overlapping UVs welcome decals, dirt or reflective stripes, and the brushes sit apart from the chassis for spinning. The truck carries CheckMate Pro certification and arrives with tidy pivots on the parts that are meant to move.",
-  "Seven variants share the page, including the base truck at $99 and a Johnston CX400 build at $99 or $149 rigged. A rigged sweeper vehicle costs $149, the brush mechanism alone is $59 or $79 rigged, and a stray blue Volkswagen Beetle costs $99. Since 2020 the machine has been picked 17 times for street scenes, municipal presentations and city traffic in games."
+  "The six listings cover the complete sweeper, the Johnston CX400 and the brush mechanism on its own. Each of these three options comes in a standard version and a rigged version. Choose the brush assembly for a close view of the rotating parts beneath the vehicle."
  ],
  "rocket-grenade-pg-7vl-for-rpg-7-930490": [
   "This anti-tank round loads into the front of a shoulder launcher, with a bulbous warhead, a slim motor tube and folding tail fins. Rocket Grenade PG 7VL for RPG 7 fits into 3,856 polygons and 4,028 vertices, and every face in the mesh is a clean quad. Faces concentrate on the ribbed motor section and the nose fuze, the parts that usually face a camera.",
@@ -93608,7 +93608,7 @@
  "harney-and-sons-pyramid-tea-bag-2602471": [
   "A pyramid-shaped mesh tea bag with loose leaves visible inside and a string tag, perfect for tea time and cafe renders. Only 1,943 polygons describe the sheer pouch and the leaves, keeping the model easy to scatter across a saucer. The pointed pouch keeps its crisp edges, the signature look of premium tea sachets.",
   "The CheckMate build keeps 1,908 vertices clean, and mixed UVs leave the mesh fabric to a translucent shader. Swap leaf colors to turn the same pouch into green, black or herbal tea varieties. It measures 9.31 x 4.13 x H3.88 cm with the string, true to a real sachet.",
-  "This page holds three versions at $13 each: the plain pyramid tea bag, a Rishi pyramid tea bag and a Twinings Earl Grey bag. Since 2026 they have suited cafe menus, food styling scenes and kitchen interiors. Lay a bag beside a steaming cup on a wooden tray for a calm morning moment."
+  "The four versions include the plain pyramid bag, a mockup with a black label and the Rishi and Twinings Earl Grey designs. Each version has the same polygon count, so switching labels keeps the mesh budget unchanged. For a close view, place the tag beside the saucer with the string draped over its edge."
  ],
  "head-wrap-bandage-on-mannequin-head-2613869": [
   "A gauze head wrap shown on a smooth mannequin head, made for medical displays, first aid courses and injury scenes. The 92,415 polygons follow overlapping layers of bandage around the crown, so the folds read naturally in close views. The mannequin keeps a neutral face, which puts all the attention on how the dressing is applied.",
