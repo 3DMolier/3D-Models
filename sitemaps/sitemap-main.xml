@@ -132,6 +132,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+<url>
+    <loc>https://3dmolierstudio.com/game-assets/m1-abrams/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://3dmolierstudio.com/docs/molier-tanks/m4-sherman/</loc>
     <lastmod>2026-12-09</lastmod>
@@ -147,6 +153,12 @@
   <url>
     <loc>https://3dmolierstudio.com/docs/molier-tanks/t-72b3/</loc>
     <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+<url>
+    <loc>https://3dmolierstudio.com/docs/molier-tanks/m1-abrams/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
