@@ -133,6 +133,12 @@
     <priority>0.8</priority>
   </url>
 <url>
+    <loc>https://3dmolierstudio.com/game-assets/t-14-armata/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+<url>
     <loc>https://3dmolierstudio.com/game-assets/amx-56-leclerc/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -165,6 +171,12 @@
   <url>
     <loc>https://3dmolierstudio.com/docs/molier-tanks/t-72b3/</loc>
     <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+<url>
+    <loc>https://3dmolierstudio.com/docs/molier-tanks/t-14-armata/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
