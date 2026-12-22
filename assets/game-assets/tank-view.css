@@ -1,0 +1,15 @@
+html.tank-open{overflow:hidden}
+.tank-enlarge,.tank-enlarge img{cursor:zoom-in}
+.tank-enlarge:focus-visible{outline:3px solid #e49a30}
+#tank-view{margin:auto;padding:0;width:96vw;height:94vh;height:94dvh;max-width:96vw;max-height:96dvh;background:#101719;color:white;border:0;border-radius:12px;overflow:hidden}
+#tank-view[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#tank-view::backdrop{background:#050a0de8}
+#tank-view :is(header,footer){display:flex;position:static;align-items:center;gap:8px;justify-content:space-between;padding:8px 12px;color:#fff;background:#101719;margin:0;height:auto}
+#tank-view span{margin-right:auto;font-variant-numeric:tabular-nums}
+#tank-view p{margin:0;color:white;text-align:center;font:15px/1.35 Arial;max-height:15vh;overflow:auto}
+#tank-view button{background:#28383e;border:1px solid #56686e;color:white;min-width:46px;height:46px;padding:0 12px;border-radius:8px;cursor:pointer;font:16px Arial}
+#tank-view footer button{font-size:32px}
+#tank-view button:is(:hover,:focus-visible){background:#43575e;outline:2px solid #ffbd5b}
+#tank-view div{overflow:auto;overscroll-behavior:contain}
+#tank-view img{display:block;width:100%;height:100%;max-width:none;object-fit:contain;cursor:zoom-in}
+#tank-view div.zoom img{width:max(200%,1200px);height:auto;cursor:zoom-out}
