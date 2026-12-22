@@ -1,4 +1,5 @@
 const models = {
+  "rheinmetall-panther-kf51-main-battle-tank-2202081": ["kf51-panther", "KF51 Panther"],
   "tank-t-14-armata-1023677": ["t-14-armata", "T-14 Armata"],
   "amx-56-leclerc-french-main-battle-tank-1135506": ["amx-56-leclerc", "AMX-56 Leclerc"],
   "us-combat-tank-m60a3-patton-1158196": ["m60a3-patton", "M60A3 Patton"],
